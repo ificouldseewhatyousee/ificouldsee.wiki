@@ -1,12 +1,17 @@
 # Building Instructions for Hide Site
 
+## Material Checklist
+* PEX Tubing (⅜” x 8’)
+* Telescoping Poles (wood preferred)
+* Tent Stakes
+* Duct Tape
+
 ## Base
 Cut the PEX tubing for the base, as illustrated below.
-![Cutting the plastic tubing](https://github.com/tiffhens/ificouldsee/blob/master/cuttingpex_web.jpg)
 
 ## Center Support
 
 ## Vertices
 
 Cut the PEX tubing for the base, as illustrated below.
-![Cutting the plastic tubing](https://github.com/tiffhens/ificouldsee/blob/master/cuttingpex_web.jpg)
+![closeup shot of chicken wire](https://github.com/tiffhens/ificouldsee/blob/master/chickenwire_closeup_web.jpg)
