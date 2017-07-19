@@ -1,7 +1,7 @@
 #### The information below explains how to build a hide site with a pre-built kit. If you want to build your own kit beforehand, please visit [this page](https://github.com/tiffhens/ificouldsee/wiki/Building-your-own-Surveillance-Kit).
 
 ## What are you building?
-You are building a hide site suitable for outdoor surveillance operations. This design is based on research references of Israel Defense Force (IDF) soliders. The images below show the hide site under construction and finished.
+You are building a hide site suitable for outdoor surveillance operations. This design is based on research references of Israel Defense Force (IDF) soldiers. The images below show the hide site under construction and finished.
 
 ![construction reference 01](https://github.com/tiffhens/ificouldsee/blob/master/IMG_8351small01.jpg)
 
