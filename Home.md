@@ -1,3 +1,7 @@
+# Project information
+## Project statement
+"If I Could See What You See" is an open-source surveillance photography project. 
+
 # Research
 ## Source types
 ### Government information
