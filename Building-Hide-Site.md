@@ -34,7 +34,7 @@ Prior to building the site go through this checklist to ensure proper preparatio
 1. Cut the PEX tubing to 26' using a measuring tape.
 ![cutting tubing](https://github.com/tiffhens/ificouldsee/blob/master/cuttingpex_web.jpg)
 2. Straighten the PEX tubing by feeding the tube between your legs and bending it straight. If you need tips on how to do so, check out this YouTube video:
-[![Straightening out PEX tubing](https://img.youtube.com/vi/WhtEb18XoCw/0.jpg)](https://www.youtube.com/watch?v=WhtEb18XoCw)
+[![Straightening out PEX tubing](https://img.youtube.com/vi/WhtEb18XoCw/0.jpg =250x)](https://www.youtube.com/watch?v=WhtEb18XoCw)
 
 3. Using a coupling, feed one of the tube ends through the coupling. 
 ![coupling by itself](https://github.com/tiffhens/ificouldsee/blob/master/coupling1.JPG)
