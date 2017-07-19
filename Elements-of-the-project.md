@@ -1,30 +1,30 @@
-### Research
+# Research
 ## Source types
-# Government information
-**** Publications
+### Government information
+**Publications**
 * Manuals
 * Training documentation
-**** Public relations
+**Public relations**
 * Written articles
 * Photo essays
 * Video clips
-**** Contracting (aka "Follow the money")
+**Contracting (aka "Follow the money")**
 * Contracting data
-**** Government contractor information
+**Government contractor information**
 * Company websites
 * Employee LinkedIn profiles
 * Job descriptions in postings on job websites
-# Press information
-**** News product
+### Press information
+**News product**
 * Written articles
 * Photo essays
 * Video clips
-# Books
-**** Memoirs
+### Books
+**Memoirs**
 * Memoirs of surveillance operators
 * Memoirs of personnel involved with surveillance operations
 **** History of surveillance operations (and/or operations with a surveillance component)
 
-### Processing source material
+# Processing source material
 
-### Creating and delivering workshops
+# Creating and delivering workshops
