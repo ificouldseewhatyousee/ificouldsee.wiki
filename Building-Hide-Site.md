@@ -12,10 +12,12 @@
 2. Straighten the PEX tubing by feeding the tube between your legs and bending it straight 
 (insert photo)
 3. Using a coupling, feed one of the tube ends through the coupling. 
-
-4. Feed the opposite end of the tubing through the same coupling.
+![coupling by itself](https://github.com/tiffhens/ificouldsee/blob/master/coupling1.JPG)
+4. Feed the opposite end of the tubing through the same coupling. 
+![coupling with tubes attached](https://github.com/tiffhens/ificouldsee/blob/master/coupling2.JPG)
 This will serve as the base of the hide site structure
 5. Attach 2 zip ties on each side to provide increased strength and to reduce sliding.
+![coupling with zip ties](https://github.com/tiffhens/ificouldsee/blob/master/couplingwithzipties.JPG)
 
 ## Center Support
 1. Place the center support in the middle of the base.
