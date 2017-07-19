@@ -5,6 +5,8 @@
 * Manuals
 * Training documentation
 
+**Publicly available training information**
+
 **Public relations**
 * Written articles
 * Photo essays
