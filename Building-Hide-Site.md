@@ -19,7 +19,7 @@ This will serve as the base of the hide site structure
 
 ## Center Support
 1. Place the center support in the middle of the base.
-
+![center support piece](https://github.com/tiffhens/ificouldsee/blob/master/basesupport_inground2.jpg)
 2. Adjust the height of the center support
 _Note: the height of the center support will determine the headspace._
 
@@ -31,9 +31,11 @@ _Note: the height of the center support will determine the headspace._
 Note: The zip ties should appear as an X
 
 ## Entry/Exit
+Determine the entry / exit point for the structure.
 
 ## Horizontal Support
 1. Cut pex tubing to form cross sections.
+
 _Note: Leave enough space for the entry / exit_
 _Note: The cross sections ideally should be attached at 3 points_
 2. Attach tubing at halfway height of the structure
