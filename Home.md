@@ -15,8 +15,10 @@
 
 **Government contractor information**
 * Company websites
+* Training course descriptions
 * Employee LinkedIn profiles
 * Job descriptions in postings on job websites
+* Equipment technical data sheets
 
 ### Press information
 **News product**
