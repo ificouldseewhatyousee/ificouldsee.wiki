@@ -6,11 +6,13 @@
 
 * "If I Could See What You See" also aims to develop tools for participants to acquire tacit knowledge of surveillance photography. Tacit knowledge is frequently defined as "knowing how" as opposed to "knowing of" or "knowing about." Surveillance and surveillance photography are embodied practices: they take place in physical space and are about understanding space and the relationships between people and activities and tools in space.
 ## Project assumptions and point-of-view
-* Surveillance is a job
-Looking at surveillance is a job—like any other job—enables us to understand it through analogy to other jobs with which we may be more familiar.
+* **Surveillance is a job**
 
-* Surveillance is conducted by bureaucracies
-Similarly to looking at surveillance as a job, looking at surveillance as a function of bureaucracies enables us to understand its operations in the context of bureaucracies that know.
+  Looking at surveillance is a job—like any other job—enables us to understand it through analogy to other jobs with which we may be more familiar.
+
+* **Surveillance is conducted by bureaucracies**
+
+  Similarly to looking at surveillance as a job, looking at surveillance as a function of bureaucracies enables us to understand its operations in the context of bureaucracies that know.
 
   This is particularly true with regards to understanding training for surveillance. The way that a bureaucracy trains its members to do one task is often if not mostly the way that that bureaucracy trains its members to do other tasks. A slightly weaker but still strong statement is that there will often be similarities between how two separate bureaucracies of similar size or similar function train their members for the same tasks.
 
