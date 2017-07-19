@@ -1,0 +1,1 @@
+This will be a page containing instructions on where to buy materials for, and how to build, your own kit.
