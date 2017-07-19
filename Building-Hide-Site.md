@@ -3,11 +3,11 @@
 ## What are you building?
 You are building a hide site suitable for outdoor surveillance operations. This design is based on research references of Israel Defense Force (IDF) soldiers. The images below show the hide site under construction and finished.
 
-![construction reference 01](https://github.com/tiffhens/ificouldsee/blob/master/IMG_8351small01.jpg)
+![construction reference 01](https://github.com/tiffhens/ificouldsee/blob/master/IMG_8351small02.jpg)
 
-![construction reference 02](https://github.com/tiffhens/ificouldsee/blob/master/8968755040_31c27e0717_o-min_small01.jpg)
+![construction reference 02](https://github.com/tiffhens/ificouldsee/blob/master/8968755040_31c27e0717_o-min_small02.jpg)
 
-![construction reference 03](https://github.com/tiffhens/ificouldsee/blob/master/camo3_small01.jpg)
+![construction reference 03](https://github.com/tiffhens/ificouldsee/blob/master/camo3.jpg)
 
 ## Checklist
 Prior to building the site go through this checklist to ensure proper preparation.
