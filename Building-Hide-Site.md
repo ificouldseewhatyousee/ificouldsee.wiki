@@ -7,7 +7,7 @@ You are building a hide site suitable for outdoor surveillance operations. This 
 
 ![construction reference 02](https://github.com/tiffhens/ificouldsee/blob/master/8968755040_31c27e0717_o-min_small02.jpg)
 
-![construction reference 03](https://github.com/tiffhens/ificouldsee/blob/master/camo3_small02.jpeg)
+![construction reference 03](https://github.com/tiffhens/ificouldsee/blob/master/camo3_small02.jpg)
 
 ## Checklist
 Prior to building the site go through this checklist to ensure proper preparation.
