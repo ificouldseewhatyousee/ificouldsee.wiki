@@ -1,1 +1,50 @@
-Welcome to the ificouldsee wiki!
+# Research
+## Source types
+### Government information
+**Publications**
+* Manuals
+* Training documentation
+
+**Public relations**
+* Written articles
+* Photo essays
+* Video clips
+
+**Contracting (aka "Follow the money")**
+* Contracting data
+
+**Government contractor information**
+* Company websites
+* Employee LinkedIn profiles
+* Job descriptions in postings on job websites
+
+### Press information
+**News product**
+* Written articles
+* Photo essays
+* Video clips
+
+### Books
+**Memoirs**
+* Memoirs of surveillance operators
+* Memoirs of personnel involved with surveillance operations
+
+**History of surveillance operations (and/or operations with a surveillance component)**
+
+# Processing source material
+## Workflow
+## Source types
+### Written
+### Data
+### Visual
+**Still images**
+* Photos
+* Illustrations
+* Maps and charts
+
+**Video**
+### Audio
+### Artifacts
+## Outputs
+
+# Creating and delivering workshops
