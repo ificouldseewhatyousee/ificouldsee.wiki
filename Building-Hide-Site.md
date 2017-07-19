@@ -81,6 +81,7 @@ _Note: The cross sections ideally should be attached at 3 points_
 5. Bend the wire to adhere to the PEX structure. Fold the edges of the wire into the structure to prevent the camouflage netting from getting caught 
 5. Repeat until the most of the top structure is covered.
 ![chicken wire overview](https://github.com/tiffhens/ificouldsee/blob/master/chickenwire_overview.jpg)
+
 ## Camouflage Net
 1.Carefully drape the camouflage netting over the structure.
 ![camo netting finished](https://github.com/tiffhens/ificouldsee/blob/master/camonetting.jpg)
