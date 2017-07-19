@@ -32,5 +32,19 @@
 **History of surveillance operations (and/or operations with a surveillance component)**
 
 # Processing source material
+## Workflow
+## Source types
+### Written
+### Data
+### Visual
+**Still images**
+* Photos
+* Illustrations
+* Maps and charts
+
+**Video**
+### Audio
+### Artifacts
+## Outputs
 
 # Creating and delivering workshops
