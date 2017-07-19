@@ -1,4 +1,4 @@
-#### The information below will explain how to build a hide site with a pre-built kit. In order to learn how to build your own kit, please visit [this page](https://github.com/tiffhens/ificouldsee/wiki/Building-your-own-Surveillance-Kit).
+#### The information below will explain how to build a hide site with a pre-built kit. If you want to build your own kit beforehand, please visit [this page](https://github.com/tiffhens/ificouldsee/wiki/Building-your-own-Surveillance-Kit).
 
 ## Checklist
 Prior to building the site go through this checklist to ensure proper preparation.
