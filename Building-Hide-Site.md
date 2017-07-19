@@ -22,7 +22,7 @@ Prior to building the site go through this checklist to ensure proper preparatio
 * Tent stakes (9 or more)
 
 ## Base
-1. Cut the PEX tubing for the base
+1. Cut the PEX tubing to 26' using a measuring tape.
 ![cutting tubing](https://github.com/tiffhens/ificouldsee/blob/master/cuttingpex_web.jpg)
 2. Straighten the PEX tubing by feeding the tube between your legs and bending it straight. If you need tips on how to do so, check out this YouTube video: [Straightening out PEX tubing](https://www.youtube.com/watch?v=WhtEb18XoCw)
 3. Using a coupling, feed one of the tube ends through the coupling. 
@@ -33,10 +33,10 @@ Prior to building the site go through this checklist to ensure proper preparatio
 ![coupling with zip ties](https://github.com/tiffhens/ificouldsee/blob/master/couplingwithzipties.JPG)
 
 ## Center Support
-1. Place the center support in the middle of the base.
+1. Orient the center support in the middle of the base.
+2. Stake the center support into the earth.
 ![center support piece](https://github.com/tiffhens/ificouldsee/blob/master/basesupport_inground2.jpg)
-2. Adjust the height of the center support
-_Note: the height of the center support will determine the headspace._
+3. Adjust the height of the center support. _Note: the height of the center support will determine the headspace._
 
 ## Vertices
 1. Unroll PEX tubing and drape the tubing from one end over the center support to the opposite side.
