@@ -1,4 +1,4 @@
-# Building Instructions for Hide Site
+# Hide-Site Building Instructions
 
 ## Checklist
 Prior to building the site go through this checklist to ensure proper preparation.
@@ -8,13 +8,23 @@ Prior to building the site go through this checklist to ensure proper preparatio
 * Size
 * Body Orientation
 * Kit Material
-* On site tools
+* On-site tools
+
+## Materials
+* Camouflage Net (After determining habitat, location, and size of the site, purchase the correct camouflage, color and size).
+* PEX Tubing (½”  x 100’)
+* PEX Tubing (⅜” x 8’)
+* Ziptie (100)
+* Landscape Fabric (optional)
+* Chicken Wire
+* Telescoping poles (wood preferred)
+* Duct Tape
+* Tent stakes (9 or more)
 
 ## Base
-1. Cut the PEX tubing for the base. 
+1. Cut the PEX tubing for the base.
 ![cutting tubing](https://github.com/tiffhens/ificouldsee/blob/master/cuttingpex_web.jpg)
-2. Straighten the PEX tubing by feeding the tube between your legs and bending it straight 
-(insert photo)
+2. Straighten the PEX tubing by feeding the tube between your legs and bending it straight. If you need tips on how to do so, check out this YouTube video: [Straightening out PEX tubing](https://www.youtube.com/watch?v=WhtEb18XoCw)
 3. Using a coupling, feed one of the tube ends through the coupling. 
 ![coupling by itself](https://github.com/tiffhens/ificouldsee/blob/master/coupling1.JPG)
 4. Feed the opposite end of the tubing through the same coupling. This will serve as the base of the hide structure.
