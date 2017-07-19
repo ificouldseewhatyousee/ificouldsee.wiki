@@ -68,6 +68,7 @@ Determine the entry / exit point for the structure.
 _Note: Leave enough space for the entry / exit_
 _Note: The cross sections ideally should be attached at 3 points_
 2. Attach tubing at halfway height of the structure
+![horizontal support detail](https://github.com/tiffhens/ificouldsee/blob/master/horizontalsupports.jpg)
 3. Zip tie the remaining horizontal supports around the vertices.
 
 ## Chicken Wire
