@@ -70,6 +70,16 @@ _Note: The cross sections ideally should be attached at 3 points_
 2. Attach tubing at halfway height of the structure
 3. Zip tie the remaining horizontal supports around the vertices.
 
+## Chicken Wire
+1. Cut approximately 6–7 four to five foot sections
+2. Unroll the chicken wire around your body to make it as flat as possible
+![chicken wire laid flat](https://github.com/tiffhens/ificouldsee/blob/master/chickenwire_laidflat.jpg)
+3. Drape a section of the chicken wire over the top of the structure
+4. Overlap sections of the chicken wire to create sturdy structure
+![chicken wire close up](https://github.com/tiffhens/ificouldsee/blob/master/chickenwire_closeup2.jpg)
+5. Bend the wire to adhere to the PEX structure. Fold the edges of the wire into the structure to prevent the camouflage netting from getting caught 
+5. Repeat until the most of the top structure is covered.
+![chicken wire overview](https://github.com/tiffhens/ificouldsee/blob/master/chickenwire_overview.jpg)
 ## Camouflage Net
 1.Carefully drape the camouflage netting over the structure.
 ![camo netting finished](https://github.com/tiffhens/ificouldsee/blob/master/camonetting.jpg)
