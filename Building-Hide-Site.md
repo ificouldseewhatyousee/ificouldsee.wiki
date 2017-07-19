@@ -1,13 +1,7 @@
 # Building Instructions for Hide Site
 
-## Material Checklist
-* PEX Tubing (⅜” x 8’)
-* Telescoping Poles (wood preferred)
-* Tent Stakes
-* Duct Tape
-
 ## Base
-1. Cut the PEX tubing for the base, as illustrated below. 
+1. Cut the PEX tubing for the base. 
 ![cutting tubing](https://github.com/tiffhens/ificouldsee/blob/master/cuttingpex_web.jpg)
 2. Straighten the PEX tubing by feeding the tube between your legs and bending it straight 
 (insert photo)
@@ -28,16 +22,26 @@ _Note: the height of the center support will determine the headspace._
 ## Vertices
 1. Unroll PEX tubing and drape the tubing from one end over the center support to the opposite side.
 2. Cut the PEX at the approximate size.
+![cutting tubing](https://github.com/tiffhens/ificouldsee/blob/master/cuttingpex_web.jpg)
 3. Wrap one zip tie around the base.
 4. Wrap a second zip tie in the opposite direction around both tubes
 Note: The zip ties should appear as an X
+5. Cut a piece of the PEX tubing and cross it with the first piece to create a X.
+6. Using 2 zip ties attach the PEX tube to the base.
+7. Wrap one or two zip ties to attach the two pex tubes, vertices, together.
+8. Cut another piece of PEX tubing place it so that it bisects the the first cross.
+9. Using 2 zip ties attach the PEX tube to the base.
+10. Cut a piece of the PEX tubing and cross it with the last piece to create a X.
+11. Using 2 zip ties attach the PEX tube to the base.
+12. Wrap one or two zip ties to attach the two pex tubes, vertices, together.
+
 
 ## Entry/Exit
 Determine the entry / exit point for the structure.
 
 ## Horizontal Support
 1. Cut pex tubing to form cross sections.
-
+![cutting tubing](https://github.com/tiffhens/ificouldsee/blob/master/cuttingpex_web.jpg)
 _Note: Leave enough space for the entry / exit_
 _Note: The cross sections ideally should be attached at 3 points_
 2. Attach tubing at halfway height of the structure
