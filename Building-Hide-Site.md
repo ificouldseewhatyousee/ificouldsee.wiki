@@ -10,7 +10,7 @@ Prior to building the site go through this checklist to ensure proper preparatio
 * Kit Material
 * On-site tools
 
-## Materials
+## Materials (see Materials wiki page for details)
 * Camouflage Net (After determining habitat, location, and size of the site, purchase the correct camouflage, color and size).
 * PEX Tubing (½”  x 100’)
 * PEX Tubing (⅜” x 8’)
