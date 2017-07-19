@@ -14,7 +14,7 @@ Prior to building the site go through this checklist to ensure proper preparatio
 * Camouflage Net (After determining habitat, location, and size of the site, purchase the correct camouflage, color and size).
 * PEX Tubing (½”  x 100’)
 * PEX Tubing (⅜” x 8’)
-* Ziptie (100)
+* Zipties (100)
 * Landscape Fabric (optional)
 * Chicken Wire
 * Telescoping poles (wood preferred)
