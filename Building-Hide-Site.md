@@ -8,13 +8,34 @@
 
 ## Base
 1. Cut the PEX tubing for the base, as illustrated below. 
-https://github.com/tiffhens/ificouldsee/blob/master/cuttingpex_web.jpg
-2. Straighten the PEX tubing by feeding the tube between your legs and bending it straight (insert photo)
+![cutting tubing](https://github.com/tiffhens/ificouldsee/blob/master/cuttingpex_web.jpg)
+2. Straighten the PEX tubing by feeding the tube between your legs and bending it straight 
+(insert photo)
+3. Using a coupling, feed one of the tube ends through the coupling. 
 
+4. Feed the opposite end of the tubing through the same coupling.
+This will serve as the base of the hide site structure
+5. Attach 2 zip ties on each side to provide increased strength and to reduce sliding.
 
 ## Center Support
+1. Place the center support in the middle of the base.
+
+2. Adjust the height of the center support
+_Note: the height of the center support will determine the headspace._
 
 ## Vertices
+1. Unroll PEX tubing and drape the tubing from one end over the center support to the opposite side.
+2. Cut the PEX at the approximate size.
+3. Wrap one zip tie around the base.
+4. Wrap a second zip tie in the opposite direction around both tubes
+Note: The zip ties should appear as an X
+
 ## Entry/Exit
+
 ## Horizontal Support
+1. Cut pex tubing to form cross sections.
+_Note: Leave enough space for the entry / exit_
+_Note: The cross sections ideally should be attached at 3 points_
+2. Attach tubing at halfway height of the structure
+3. Zip tie the remaining horizontal supports around the vertices.
 
