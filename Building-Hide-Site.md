@@ -65,9 +65,8 @@ _Note: If working alone, use the tie downs on the edge of the net and tie them t
 _Note: Symmetry may not be desired if the terrain is uneven. An irregular shape might match the site more appropriately._
 
 ## Visual Check
-Step 1: Walk around the entire structure and check to make sure you are concealed
-	Question to address:
+* Walk around the entire structure and check to make sure you are concealed, and ask yourself these questions:
 At what range is the hide site not detectable?
 If you are seen from far away can you add more natural foliage to increase your concealment?
-Step 2: Make adjustments to the structure to make it fit in accordance with the terrain and your desired shape
+* Make adjustments to the structure to make it fit in accordance with the terrain and your desired shape
 
