@@ -1,5 +1,15 @@
 # Building Instructions for Hide Site
 
+## Checklist
+Prior to building the site go through this checklist to ensure proper preparation.
+* Terrain Identification
+* Duration
+* Sight Orientation
+* Size
+* Body Orientation
+* Kit Material
+* On site tools
+
 ## Base
 1. Cut the PEX tubing for the base. 
 ![cutting tubing](https://github.com/tiffhens/ificouldsee/blob/master/cuttingpex_web.jpg)
