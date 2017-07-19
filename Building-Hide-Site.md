@@ -35,7 +35,7 @@ Prior to building the site go through this checklist to ensure proper preparatio
 ![cutting tubing](https://github.com/tiffhens/ificouldsee/blob/master/cuttingpex_web.jpg)
 2. Straighten the PEX tubing by feeding the tube between your legs and bending it straight. If you need tips on how to do so, check out this YouTube video:
 
-[![Straightening out PEX tubing](https://www.youtube.com/watch?v=WhtEb18XoCw/0.jpg)](https://www.youtube.com/watch?v=WhtEb18XoCw)
+[![Straightening out PEX tubing](https://img.youtube.com/vi/v=WhtEb18XoCw/0.jpg)](https://www.youtube.com/watch?v=WhtEb18XoCw)
 3. Using a coupling, feed one of the tube ends through the coupling. 
 ![coupling by itself](https://github.com/tiffhens/ificouldsee/blob/master/coupling1.JPG)
 4. Feed the opposite end of the tubing through the same coupling. This will serve as the base of the hide structure.
