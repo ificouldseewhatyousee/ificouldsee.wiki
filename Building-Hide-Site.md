@@ -22,7 +22,7 @@ Prior to building the site go through this checklist to ensure proper preparatio
 * Tent stakes (9 or more)
 
 ## Base
-1. Cut the PEX tubing for the base.
+1. Cut the PEX tubing for the base
 ![cutting tubing](https://github.com/tiffhens/ificouldsee/blob/master/cuttingpex_web.jpg)
 2. Straighten the PEX tubing by feeding the tube between your legs and bending it straight. If you need tips on how to do so, check out this YouTube video: [Straightening out PEX tubing](https://www.youtube.com/watch?v=WhtEb18XoCw)
 3. Using a coupling, feed one of the tube ends through the coupling. 
@@ -49,6 +49,7 @@ _Note: the height of the center support will determine the headspace._
 ![first piece added](https://github.com/tiffhens/ificouldsee/blob/master/perimeter_firstpiece2.jpg)
 5. Cut a piece of the PEX tubing and cross it with the first piece to create an "x".
 6. Using 2 zip ties, attach the PEX tube to the base.
+![zip ties crossed](https://github.com/tiffhens/ificouldsee/blob/master/zipties_crossed.jpg)
 7. Wrap one or two zip ties to attach the two pex tubes, vertices, together.
 ![second piece added](https://github.com/tiffhens/ificouldsee/blob/master/perimeter_secondpiece.jpg)
 8. Cut another piece of PEX tubing place it so that it bisects the the first cross.
