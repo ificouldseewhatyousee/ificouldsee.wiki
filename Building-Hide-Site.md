@@ -17,9 +17,8 @@ Prior to building the site go through this checklist to ensure proper preparatio
 (insert photo)
 3. Using a coupling, feed one of the tube ends through the coupling. 
 ![coupling by itself](https://github.com/tiffhens/ificouldsee/blob/master/coupling1.JPG)
-4. Feed the opposite end of the tubing through the same coupling. 
+4. Feed the opposite end of the tubing through the same coupling. This will serve as the base of the hide structure.
 ![coupling with tubes attached](https://github.com/tiffhens/ificouldsee/blob/master/coupling2.JPG)
-This will serve as the base of the hide site structure
 5. Attach 2 zip ties on each side to provide increased strength and to reduce sliding.
 ![coupling with zip ties](https://github.com/tiffhens/ificouldsee/blob/master/couplingwithzipties.JPG)
 
@@ -37,22 +36,17 @@ _Note: the height of the center support will determine the headspace._
 3. Wrap one zip tie around the base.
 (insert photo)
 4. Wrap a second zip tie in the opposite direction around both tubes
-_Note: The zip ties should appear as an "x"_
+![first piece added](https://github.com/tiffhens/ificouldsee/blob/master/perimeter_firstpiece2.jpg)
 5. Cut a piece of the PEX tubing and cross it with the first piece to create an "x".
-(insert photo)
-6. Using 2 zip ties attach the PEX tube to the base.
-(insert photo)
+6. Using 2 zip ties, attach the PEX tube to the base.
 7. Wrap one or two zip ties to attach the two pex tubes, vertices, together.
-(insert photo)
+![second piece added](https://github.com/tiffhens/ificouldsee/blob/master/perimeter_secondpiece.jpg)
 8. Cut another piece of PEX tubing place it so that it bisects the the first cross.
-(insert photo)
 9. Using 2 zip ties attach the PEX tube to the base.
-(insert photo)
 10. Cut a piece of the PEX tubing and cross it with the last piece to create a X.
-(insert photo)
 11. Using 2 zip ties attach the PEX tube to the base.
-(insert photo)
 12. Wrap one or two zip ties to attach the two pex tubes, vertices, together.
+![all pieces together](https://github.com/tiffhens/ificouldsee/blob/master/perimeter_fourthpiece.jpg)
 
 ## Entry/Exit
 Determine the entry / exit point for the structure.
