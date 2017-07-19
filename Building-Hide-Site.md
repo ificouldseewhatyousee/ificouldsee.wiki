@@ -21,20 +21,28 @@ _Note: the height of the center support will determine the headspace._
 
 ## Vertices
 1. Unroll PEX tubing and drape the tubing from one end over the center support to the opposite side.
+(insert photo)
 2. Cut the PEX at the approximate size.
 ![cutting tubing](https://github.com/tiffhens/ificouldsee/blob/master/cuttingpex_web.jpg)
 3. Wrap one zip tie around the base.
+(insert photo)
 4. Wrap a second zip tie in the opposite direction around both tubes
-Note: The zip ties should appear as an X
-5. Cut a piece of the PEX tubing and cross it with the first piece to create a X.
+_Note: The zip ties should appear as an "x"_
+5. Cut a piece of the PEX tubing and cross it with the first piece to create an "x".
+(insert photo)
 6. Using 2 zip ties attach the PEX tube to the base.
+(insert photo)
 7. Wrap one or two zip ties to attach the two pex tubes, vertices, together.
+(insert photo)
 8. Cut another piece of PEX tubing place it so that it bisects the the first cross.
+(insert photo)
 9. Using 2 zip ties attach the PEX tube to the base.
+(insert photo)
 10. Cut a piece of the PEX tubing and cross it with the last piece to create a X.
+(insert photo)
 11. Using 2 zip ties attach the PEX tube to the base.
+(insert photo)
 12. Wrap one or two zip ties to attach the two pex tubes, vertices, together.
-
 
 ## Entry/Exit
 Determine the entry / exit point for the structure.
@@ -46,4 +54,20 @@ _Note: Leave enough space for the entry / exit_
 _Note: The cross sections ideally should be attached at 3 points_
 2. Attach tubing at halfway height of the structure
 3. Zip tie the remaining horizontal supports around the vertices.
+
+## Camouflage Net
+1.Carefully drape the camouflage netting over the structure.
+![camo netting finished](https://github.com/tiffhens/ificouldsee/blob/master/camonetting.jpg)
+_Note: If working alone, use the tie downs on the edge of the net and tie them to the structure. Do this at approximately 3 or 4 points to help you drape the netting._
+
+## Concealment
+* It is recommended that to add natural foliage such as grass, branches, leaves, etc. to create a more inconspicuous hide site. As a rule of thumb you want to have 70 / 30 ratio. 70% natural and 30% unnatural visible from the outside.
+_Note: Symmetry may not be desired if the terrain is uneven. An irregular shape might match the site more appropriately._
+
+## Visual Check
+Step 1: Walk around the entire structure and check to make sure you are concealed
+	Question to address:
+At what range is the hide site not detectable?
+If you are seen from far away can you add more natural foliage to increase your concealment?
+Step 2: Make adjustments to the structure to make it fit in accordance with the terrain and your desired shape
 
