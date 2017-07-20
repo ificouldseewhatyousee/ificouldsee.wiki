@@ -53,10 +53,9 @@ Prior to building the site go through this checklist to ensure proper preparatio
 1. Unroll PEX tubing and drape the tubing from one end over the center support to the opposite side.
 (insert photo)
 2. Cut the PEX at the approximate size.
-![cutting tubing](https://github.com/tiffhens/ificouldsee/blob/master/cuttingpex_web.jpg)
 3. Wrap one zip tie around the base.
-(insert photo)
-4. Wrap a second zip tie in the opposite direction around both tubes
+![zip ties close up](https://github.com/tiffhens/ificouldsee/blob/master/ziptiescloseup.jpg)
+4. Wrap a second zip tie in the opposite direction around both tubes.
 ![first piece added](https://github.com/tiffhens/ificouldsee/blob/master/perimeter_firstpiece2.jpg)
 5. Cut a piece of the PEX tubing and cross it with the first piece to create an "x".
 6. Using 2 zip ties, attach the PEX tube to the base.
@@ -71,11 +70,10 @@ Prior to building the site go through this checklist to ensure proper preparatio
 ![all pieces together](https://github.com/tiffhens/ificouldsee/blob/master/perimeter_fourthpiece.jpg)
 
 ## Entry/Exit
-Determine the entry / exit point for the structure.
+Determine the entry / exit point for the structure, and ensure that before placing any horizontal support on the structure, you have enough space to get in and out.
 
 ## Horizontal Support
 1. Cut pex tubing to form cross sections.
-![cutting tubing](https://github.com/tiffhens/ificouldsee/blob/master/cuttingpex_web.jpg)
 _Note: Leave enough space for the entry / exit_
 _Note: The cross sections ideally should be attached at 3 points_
 2. Attach tubing at halfway height of the structure
