@@ -42,25 +42,26 @@
 **Contracting (aka "Follow the money")**
 * Contracting data
 
-**Government contractor information**
-* Company websites
-* Training course descriptions
-* Employee LinkedIn profiles
-* Job descriptions in postings on job websites
-* Equipment technical data sheets
+### Government contractor information
+**Company websites**
+**Training course descriptions**
+**Equipment technical data sheets**
+**Job descriptions in postings on job websites**
 
-### Press information
-**News product**
-* Written articles
-* Photo essays
-* Video clips
-
-### Books
+### People information
+**Employee LinkedIn profiles**
 **Memoirs**
 * [Memoirs of surveillance operators](https://github.com/tiffhens/ificouldsee/wiki/Memoirs-of-surveillance-operators)
 * Memoirs of personnel involved with surveillance operations
 
-**History of surveillance operations (and/or operations with a surveillance component)**
+### Third party information
+**Press**
+* Written articles
+* Photo essays
+* Video clips
+**Academic
+* History of surveillance operations (and/or operations with a surveillance component)
+* Surveillance studies literature
 
 # Processing source material
 ## Workflow
