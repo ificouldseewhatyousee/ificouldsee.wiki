@@ -44,12 +44,16 @@
 
 ### Government contractor information
 **Company websites**
+
 **Training course descriptions**
+
 **Equipment technical data sheets**
+
 **Job descriptions in postings on job websites**
 
 ### People information
 **Employee LinkedIn profiles**
+
 **Memoirs**
 * [Memoirs of surveillance operators](https://github.com/tiffhens/ificouldsee/wiki/Memoirs-of-surveillance-operators)
 * Memoirs of personnel involved with surveillance operations
@@ -59,7 +63,8 @@
 * Written articles
 * Photo essays
 * Video clips
-**Academic
+
+**Academic**
 * History of surveillance operations (and/or operations with a surveillance component)
 * Surveillance studies literature
 
