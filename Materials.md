@@ -6,9 +6,9 @@ Materials can be be sourced through a hardware store and Amazon.
 
 ### Rural Hide Site
 * Camouflage Net (After determining habitat, location, and size of the site, purchase the correct camouflage, color and size).
-* PEX Tubing (½” x 100’)
-* PEX Tubing (⅜” x 8’)
-* Zipties (100)
+* PEX Tubing (½" x 100')
+* PEX Tubing (⅜" x 8')
+* Zipties 8" (100)
 * Landscape Fabric (optional)
 * Chicken Wire
 * Telescoping poles (wood preferred)
