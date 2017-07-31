@@ -4,7 +4,7 @@ In order to build both the rural and urban hide site, we followed this framework
 Overall, this framework of analysis should allow you to closely examine other source materials and provide a guideline about how can you develop a different form of physical surveillance technique (e.g. ghillie suit). As some of the questions will not readily fit the new scenario adapt the questions to fit your new case.
 
 ## How to process an image
-It is plausible then you will not be able to answer all the questions. It is not a deterrent, but an opportunity to create your own techniques.
+It is plausible then you will not be able to answer all the questions, but to try answer as many as possible. It is not a deterrent, but an opportunity to create your own techniques.
 
 ### Source / Context
 * Where do you find this image?
@@ -34,7 +34,7 @@ It is plausible then you will not be able to answer all the questions. It is not
 * What optics are they using?
 * How are they supporting the optic?
 
-Misc
+### Miscellaneous
 * What information is missing that is important in aiding your understanding?
 * Create a list of questions that are specific to the image that should be answered?
 
