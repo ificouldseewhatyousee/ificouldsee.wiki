@@ -116,10 +116,11 @@ _Note: Folding reduces the potential for the camouflage netting to get caught in
 
 2. Collapse the center support into smaller pieces.
 3. Use the zip ties to group objects together (stakes with stakes, couplings with couplings, etc.)
+
 ![](https://github.com/tiffhens/ificouldsee/blob/master/pack_stakes.JPG)
 
 4. Pack tools, stakes, wood poles, couplings, etc. into the center of the chicken wire.
-
+![](https://github.com/tiffhens/ificouldsee/blob/master/pack_toolsinwire.JPG)
 
 5. Pack kitbag
 
