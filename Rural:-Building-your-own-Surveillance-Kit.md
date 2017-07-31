@@ -9,6 +9,7 @@ External Frame Backpack
 The center support is used to support the structure’s weight and to provide a larger surface area for the headspace canopy.
 
 To make the center support assemble the material and tool list below and follow the short set of instructions.
+![](https://github.com/tiffhens/ificouldsee/blob/master/basesupport_inground2.jpg)
 
 ### Materials List
 * PEX Tubing (⅜” x 8’)
@@ -21,6 +22,8 @@ To make the center support assemble the material and tool list below and follow 
 * Cordless Drill
 * ⅜” Drill bit
 * Vice
+
+![](https://github.com/tiffhens/ificouldsee/blob/master/drilledholes_closeup.jpg)
 
 1. Drill the first hole approximately a ½” from the top
 2. Drill the second hole below the first hole at 90 degrees (perpendicular)
@@ -35,6 +38,8 @@ _Note: The ensuing shape should form a figure 8._
 5. Wrap duct tape around the two ends
 6. Using a tent stake and duct tape wrap the two objects together at the bottom of the pole
 
+![](https://github.com/tiffhens/ificouldsee/blob/master/basesupport_stakeattach.jpg)
+
 ## Build couplings
 Make 2 sets to bring in the surveillance kit.
 
@@ -45,6 +50,8 @@ Make 2 sets to bring in the surveillance kit.
 ### Tool list
 * PEX pipe cutter or garden shears
 * Tape measure
+
+![](https://github.com/tiffhens/ificouldsee/blob/master/coupling1.JPG)
 
 1. Measure and cut four pieces of the ¾” of PEX tubing at a length of 4”.
 2. Apply and wrap duct tape around one of the 4” pieces.
