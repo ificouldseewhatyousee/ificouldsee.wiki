@@ -24,6 +24,7 @@ To make the center support assemble the material and tool list below and follow 
 
 1. Drill the first hole approximately a ½” from the top
 2. Drill the second hole below the first hole at 90 degrees (perpendicular)
+
 _Note: Keep the distance between the two holes as close as possible. However, be careful to not overlap the two holes._
 
 3.
