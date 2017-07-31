@@ -8,13 +8,13 @@ Materials can be be sourced through a hardware store and Amazon.
 * Camouflage Net (After determining habitat, location, and size of the site, purchase the correct camouflage, color and size).
 * PEX Tubing (½" x 100')
 * PEX Tubing (⅜" x 8')
-* Zipties 8" (100)
-* Landscape Fabric (optional)
-* Chicken Wire
+* Zip ties 8" (100)
+* Zip ties 11" (50)
+* Landscape Fabric (dependent on terrain of site)
+* Chicken Wire / Poultry Netting (1” x 24” x 25’ / 20 gauge, galvanized)
 * Telescoping poles (wood preferred)
 * Duct Tape
-* Tent stakes (9 or more)
-
+* Tent stakes (1 required more needed for irregular sites)
 
 ### Urban Hide Site #1
 * 3 telescoping poles
