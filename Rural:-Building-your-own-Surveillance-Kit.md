@@ -34,3 +34,21 @@ _Note: The ensuing shape should form a figure 8._
 
 5. Wrap duct tape around the two ends
 6. Using a tent stake and duct tape wrap the two objects together at the bottom of the pole
+
+## Build couplings
+Make 2 sets to bring in the surveillance kit.
+
+### Material list
+* PEX Tubing (¾” x 10’)
+* Duct Tape
+
+### Tool list_
+* PEX pipe cutter or garden shears
+* Tape measure
+
+1. Measure and cut four pieces of the ¾” of PEX tubing at a length of 4”.
+2. Apply and wrap duct tape around one of the 4” pieces.
+3. Place one more 4” piece parallel / adjacent to the first piece and wrap the duct tape around both pieces.
+4. Apply and wrap duct tape around the remaining two pieces to have a total of two couplings.
+
+_Note: It is recommended to have two couplings, one to use one as a backup. If necessary make and bring more if your site is particularly challenging._
