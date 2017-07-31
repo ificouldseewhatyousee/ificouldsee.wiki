@@ -42,7 +42,7 @@ Make 2 sets to bring in the surveillance kit.
 * PEX Tubing (¾” x 10’)
 * Duct Tape
 
-### Tool list_
+### Tool list
 * PEX pipe cutter or garden shears
 * Tape measure
 
