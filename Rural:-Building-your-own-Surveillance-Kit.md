@@ -27,4 +27,10 @@ To make the center support assemble the material and tool list below and follow 
 
 _Note: Keep the distance between the two holes as close as possible. However, be careful to not overlap the two holes._
 
-3.
+3. Feed the ⅜” Tubing through the first hole
+4. Using the opposite end, feed the tubing through the second hole.
+
+_Note: The ensuing shape should form a figure 8._
+
+5. Wrap duct tape around the two ends
+6. Using a tent stake and duct tape wrap the two objects together at the bottom of the pole
