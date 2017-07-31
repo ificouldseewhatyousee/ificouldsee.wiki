@@ -100,6 +100,8 @@ Three types, three colors
 * Wire cutter
 * Tape Measure
 
+![](https://github.com/tiffhens/ificouldsee/blob/master/chickenwire_laidflat.jpg)
+
 1. Unroll your tape measure
 2. Cut the 4'–5' sections of the wire
 Note: You should have enough material for 6 sections
