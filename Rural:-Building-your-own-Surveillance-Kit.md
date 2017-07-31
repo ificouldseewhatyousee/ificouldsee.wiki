@@ -67,6 +67,8 @@ However, if a hide site is irregular (grade or shape) then onsite cutting is mor
 
 Determine what type of site you will be surveilling at and then choose whether to pre cut or not.
 
+![](https://github.com/tiffhens/ificouldsee/blob/master/pex_measure.JPG)
+
 ### Material list
 PEX Tubing (¾” x 10’)
 Duct Tape
@@ -109,8 +111,15 @@ _Note: Folding reduces the potential for the camouflage netting to get caught in
 ## Pack Equipment in Kitbag
 
 1. Roll chicken wire as tightly as possible and use zip ties to enclose
+![](https://github.com/tiffhens/ificouldsee/blob/master/pack_rollwire.JPG)
+![](https://github.com/tiffhens/ificouldsee/blob/master/pack_ziptiechickenwire.JPG)
+
 2. Collapse the center support into smaller pieces.
 3. Use the zip ties to group objects together (stakes with stakes, couplings with couplings, etc.)
+![](https://github.com/tiffhens/ificouldsee/blob/master/pack_stakes.JPG)
+
 4. Pack tools, stakes, wood poles, couplings, etc. into the center of the chicken wire.
+
+
 5. Pack kitbag
 
