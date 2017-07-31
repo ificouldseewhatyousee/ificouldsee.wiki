@@ -43,10 +43,10 @@ It is plausible then you will not be able to answer all the questions, but to tr
 
 ## Example
 Below is an example of how an image would be analyzed.
-![](https://github.com/tiffhens/ificouldsee/blob/master/tumblr_ng4hc2v0u31skaxu8o1_1280.jpeg)
+![](https://github.com/tiffhens/ificouldsee/blob/master/uY_1pInPvUg.jpeg)
 
 ### Filename:
-tumblr_ng4hc2v0u31skaxu8o1_1280.jpeg
+uY_1pInPvUg.jpeg
 
 ### Brief Description: 
 Indoor Urban hide-sight
