@@ -52,3 +52,58 @@ Make 2 sets to bring in the surveillance kit.
 4. Apply and wrap duct tape around the remaining two pieces to have a total of two couplings.
 
 _Note: It is recommended to have two couplings, one to use one as a backup. If necessary make and bring more if your site is particularly challenging._
+
+## Pre-cut PEX tubing
+In general, pre cutting the PEX tubing before building the hide site on site is desired. If terrain is flat or has a mild grade then pre cutting is ideal. Less tools are needed while on site and the task can be completed by one person.
+
+However, if a hide site is irregular (grade or shape) then onsite cutting is more suitable. In this scenario it is highly suggested that 2 people complete the hide site. 
+
+Determine what type of site you will be surveilling at and then choose whether to pre cut or not.
+
+### Material list
+PEX Tubing (¾” x 10’)
+Duct Tape
+
+### Tool list
+PEX pipe cutter or garden shears
+Tape measure
+3 different color markers or tape
+
+1. Unroll your tape measure
+2. Unroll PEX tubing and cut to lengths for the type of piece listed below
+
+_Note:  Quantity is listed within the (x). You should have approximately 5 feet material left over._
+
+Base: 26"
+Vertices (4): 11' 6"
+Horizontal support (2): 11'
+
+3. Label each type of piece with a color coded marker or tape to aid your setup in the field.
+Three types, three colors
+
+## Pre-cut Chicken wire
+
+### Material list
+* Chicken Wire / Poultry Netting (1" x 24" x 25' / 20 gauge, galvanized, black, or green)
+* Duct Tape
+
+### Tool list
+* Wire cutter
+* Tape Measure
+
+1. Unroll your tape measure
+2. Cut the 4'–5' sections of the wire
+Note: You should have enough material for 6 sections
+
+3. Fold over the ends of the chicken wire
+
+_Note: Folding reduces the potential for the camouflage netting to get caught in the wire and to also prevent a sharp metal object injuring you when setting up the tent in the field._
+
+## Pack Equipment in Kitbag
+
+1. Roll chicken wire as tightly as possible and use zip ties to enclose
+2. Collapse the center support into smaller pieces.
+3. Use the zip ties to group objects together (stakes with stakes, couplings with couplings, etc.)
+4. Pack tools, stakes, wood poles, couplings, etc. into the center of the chicken wire.
+5. Pack kitbag
+
