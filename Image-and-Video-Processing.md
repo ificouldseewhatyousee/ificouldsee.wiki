@@ -49,7 +49,7 @@ Below is an example of how an image would be analyzed.
 uY_1pInPvUg.jpeg
 
 ### Brief Description: 
-Indoor Urban hide-sight
+Indoor Urban Hide Site
 
 ### Sources / Context:
 Where do you find this image?
