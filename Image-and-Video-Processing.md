@@ -121,7 +121,7 @@ The cord is used to stabilize the back of the rifle. The rifle is nearly level t
 
 In practice, one should also conduct a full processing of the new image.
 
-## How to process an video
+## How to process a video
 Processing a video shares many of the same elements of processing an image. You will ask the same questions. As video contains more information, you will need to break down the video into discrete images.
 
 ### Video to Image
