@@ -114,8 +114,7 @@ _Note: Folding reduces the potential for the camouflage netting to get caught in
 
 1. Roll chicken wire as tightly as possible and use zip ties to enclose
 ![](https://github.com/tiffhens/ificouldsee/blob/master/pack_rollwire.JPG)
-![](https://github.com/tiffhens/ificouldsee/blob/master/pack_ziptiechickenwire.JPG)
-
+![zip ties](https://github.com/tiffhens/ificouldsee/blob/master/ziptie2.JPG)
 2. Collapse the center support into smaller pieces.
 3. Use the zip ties to group objects together (stakes with stakes, couplings with couplings, etc.)
 
