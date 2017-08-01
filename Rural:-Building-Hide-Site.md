@@ -106,3 +106,18 @@ At what range is the hide site not detectable?
 If you are seen from far away can you add more natural foliage to increase your concealment?
 * Make adjustments to the structure to make it fit in accordance with the terrain and your desired shape
 
+### Disassemble hide site
+
+1. Carefully remove the netting from the structure.
+2. Fold netting in half, thirds, roll, and place back in bag.
+3. Remove the chicken wire.
+4. Roll chicken wire as tightly as possible and use zip ties to enclose
+5. Using the cable cutters cut and remove the zip ties at each connection point of the PEX tubing
+6. Place all pex tubing into one loop
+_Note: Recoil the pex tubing in order to create a small circumference_
+7. Use remaining 11” zip ties (4–5) to tie pex tubing together
+8. Remove the center support, collapse into smaller pieces
+9. Use the zip ties to group objects together (stakes, wood poles, couplings, etc.)
+10. Pack tools, stakes, wood poles, couplings, etc. into the center of the chicken wire.
+11. Pack kitbag
+12. Check to see if any materials have been left.
