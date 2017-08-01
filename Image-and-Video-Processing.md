@@ -129,6 +129,11 @@ Processing a video shares many of the same elements of processing an image. You 
 2. For each significant moment add a timestamp and brief written description. This is your overview timeline. _Ask yourself, what would be a helpful still shot?_
 3. Take a screenshot at each moment.
 
+Example:
+This is taken from an IDF movie, this shows how and what images are notated.
+![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_processing_example-01.png)
+![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_processing_example-02.png)
+
 ### Source / Context
 * Where do you find this video?
 * Where is this video located?
