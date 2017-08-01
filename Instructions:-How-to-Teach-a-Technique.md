@@ -51,8 +51,8 @@ In order for students to grasp the concepts, prepared examples are necessary. Re
 Print the following materials
 
 ### For Each Student:
-Material and Tool Checklist, space included for student notes
-Map of the Field site with the perimeter outlined
+* Material and Tool Checklist (space included for student notes)
+* Map of the Field site with the perimeter outlined
 
 ### For the Class:
 Pictures of IDF hide site
