@@ -6,7 +6,8 @@ Instructing students about surveillance techniques presents a different set of c
 When conducting workshops keep notes about how workshops are conducted and received. Reflect on what feedback from the students could be incorporated, what things could be made more clear, what can be removed, or what could be added.
 
 Below is a step by step manual explaining how to be an instructor for building a rural hide site. Use this as a template to build your own instruction workflow for a different surveillance or media processing task.
-Instruction Notes: How to Build a Rural Hide Site
+
+# Instruction Notes: How to Build a Rural Hide Site
 
 ## Instructor Persona
 The purpose of the workshop is to teach and also to create a space that allows students to offer feedback and suggestions. We encourage a dialogue that is open to trying alternative ways of making. With this in mind, ask your students throughout the workshop for questions and feedback about the current task. We built into the schedule designated times for feedback and debrief sessions. Incorporate feedback into the workshop and refine the process as you become conversant with the workshop material and after leading several workshops. 
