@@ -136,11 +136,11 @@ This is taken from an IDF movie, this shows how and what images are notated.
 
 ### Source / Context
 * Where do you find this video?
-* Where is this video located?
-* Who is in this video and how many people are in the video?
-* Describe what the people in the video are doing?
+* Where is this image physically taken?
+* Who is in this video, and how many people are in the video?
+* What are the people in the video doing? How can you tell?
 * Is this a training video or real world video
-* What kind of video is this propaganda, training video, documentary, movie, news report, art, etc.?
+* What kind of video is this? i.e. propaganda, training video, documentary, movie, news report, art, etc.?
 
 ### Environment / Terrain
 * Describe the terrain 
