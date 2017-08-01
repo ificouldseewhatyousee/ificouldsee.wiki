@@ -106,7 +106,7 @@ At what range is the hide site not detectable?
 If you are seen from far away can you add more natural foliage to increase your concealment?
 * Make adjustments to the structure to make it fit in accordance with the terrain and your desired shape
 
-### Disassemble hide site
+## Disassemble hide site
 
 1. Carefully remove the netting from the structure.
 2. Fold netting in half, thirds, roll, and place back in bag.
