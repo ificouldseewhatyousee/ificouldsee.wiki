@@ -42,8 +42,6 @@ It is plausible then you will not be able to answer all the questions, but to tr
 * Create a list of questions that are specific to the image that should be answered?
 
 
-***
-
 ## Example
 Below is an example of how an image would be analyzed.
 ![](https://github.com/tiffhens/ificouldsee/blob/master/uY_1pInPvUg.jpeg)
@@ -73,7 +71,7 @@ Is this a training image or real world image?
 _Most likely a training image as neither soldier is looking at the target._
 
 ### Environment / Terrain
-Describe the terrain 
+Describe the terrain.
 _Terrain is not visible. Appears to be inside a storage space during the day. Garage door tracks are visible. The door to the right is ajar._
 
 Is the site concealed?
@@ -99,7 +97,7 @@ What is the relationship of the people to the concealed structure?
 _Soldiers are setback from the window. The sniper is seated and as far back as possible._
 
 Describe the techniques that are visible that allows them to perform their task.
-_The screen is hung at an angle. They are using the track of the garage door as a fixed point to hang the screen. The portion of the screen closest to the target is not visible. _.
+_The screen is hung at an angle. They are using the track of the garage door as a fixed point to hang the screen. The portion of the screen closest to the target is not visible._
 
 What optics are they using?
 _Optic is the sight on the rifle. Specific sight is unknown._
@@ -122,3 +120,44 @@ In order to answer the questions from the previous image. We conducted further v
 The cord is used to stabilize the back of the rifle. The rifle is nearly level to the ground. The cord and the tripod seems to allow the sniper to make finite movements in the horizontal orientation removing most of the vertical movements that could impeded his ability to hit the target.
 
 In practice, one should also conduct a full processing of the new image.
+
+## How to process an video
+Processing a video shares many of the same elements of processing an image. You will ask the same questions. As video contains more information, you will need to break down the video into discrete images.
+
+### Video to Image
+1. Watch the video.
+2. For each significant moment add a timestamp and brief written description. This is your overview timeline. _Ask yourself, what would be a helpful still shot?_
+3. Take a screenshot at each moment.
+
+### Source / Context
+* Where do you find this video?
+* Where is this video located?
+* Who is in this video and how many people are in the video?
+* Describe what the people in the video are doing?
+* Is this a training video or real world video
+* What kind of video is this propaganda, training video, documentary, movie, news report, art, etc.?
+
+### Environment / Terrain
+* Describe the terrain 
+* Is the site in a forest, desert, marshland, warehouse, building, etc.?
+* Inside or outside?
+* What is the time of day?
+* Is the site concealed?
+* Is the site elevated?
+* What is the site’s physical relationship to the target?
+* What and who are they looking at?
+* Why have they chosen this site?
+
+### Equipment / Materials / Tools
+* Identify and list all the equipment, materials, and tools
+* What is the relationship of the people to the concealed structure?
+* Are they close or far?
+* Is their sight line small or large?
+* Describe the techniques that are visible that allows them to perform their task. (e.g. How are they hanging the screen?
+* Are they using onsite, found, or natural (e.g. tarp, sandbag, grass, leaves, etc.) materials to reinforce the site or provide more camouflage?
+* What optics are they using?
+* How are they supporting the optic?
+
+### Miscellaneous
+* What information is missing that is important in aiding your understanding?
+* Create a list of questions that are specific to the screenshot that should be answered?
