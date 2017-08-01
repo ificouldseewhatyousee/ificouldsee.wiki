@@ -38,7 +38,7 @@ It is recommended that the hide site workshop takes place over two sessions. Thi
 The amount of materials needed is dependent on class size. If you have a group of 2, you will need enough material for one instructor hide site, one student hide site, and prepared examples (center support, couplings, zip tie connections, etc.). Students may break the materials during the first session, have enough extra material to anticipate this possible problem. Plan in advance and leave enough time before holding the workshop for materials to be delivered and to run through a rehearsal.
 
 ## Examples
-In order for students to grasp the concepts, prepared examples are necessary. Recommended examples are listed below. Keep in mind this is working list, add or remove examples. 
+In order for students to grasp the concepts, prepared examples are necessary. Recommended examples are listed below. Keep in mind this is a working list, add or remove examples. 
 
 * Center Support (⅜” pex tubing, duct tape, extender pole)
 * Couplings (¾” pex tubing, duct tape)
