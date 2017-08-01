@@ -130,7 +130,7 @@ Processing a video shares many of the same elements of processing an image. You 
 3. Take a screenshot at each moment.
 
 Example:
-This is taken from an IDF movie, this shows how and what images are notated.
+This is taken from an IDF movie, this shows how are notated into a timeline.
 ![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_processing_example-01.png)
 ![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_processing_example-02.png)
 
