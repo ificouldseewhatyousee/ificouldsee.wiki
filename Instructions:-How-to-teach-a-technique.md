@@ -466,10 +466,10 @@ Chicken Wire
 Step 1: Unroll the chicken wire around your body to make it as flat as possible
 Step 2: Drape a section of the chicken wire over the top of the structure
 Note: Overlap sections of the chicken wire to create sturdy structure
-Step 3: Bend the wire to adhere to the PEX structure
+3: Bend the wire to adhere to the PEX structure
 Note: You can fold the edges of the wire around a horizontal support, vertex, or another section of chicken wire for more stability.
-Step 5: Repeat until the most of the top structure is covered.
-Step 6: Fit it and press the wire down to create an even surface
+5. Repeat until the most of the top structure is covered.
+6. Fit it and press the wire down to create an even surface
 
 Camouflage Net
 Step 1: Carefully drape the camouflage netting over the structure.
@@ -480,24 +480,23 @@ It is recommended that to add natural foliage such as grass, branches, leaves, e
 Note: Symmetry may not be desired if the terrain is uneven. An irregular shape might match the site more appropriately.
 
 Visual Check
-Step 1: Walk around the entire structure and check to make sure you are concealed
+1. Walk around the entire structure and check to make sure you are concealed
 	Question to address:
 At what range is the hide site not detectable?
-If you are seen from far away can you add more natural foliage to increase your concealment?
-Step 2: Make adjustments to the structure to make it fit in accordance with the terrain and your desired shape
+2. Make adjustments to the structure to make it fit in accordance with the terrain and your desired shape
 
-D. Disassemble hide site
+## ## Disassemble hide site
 
-Step 1: Carefully remove the netting from the structure.
-Step 2: Fold netting in half, thirds, roll, and place back in bag.
-Step 3: Remove the chicken wire.
-Step 4: Roll chicken wire as tightly as possible and use zip ties to enclose
-Step 5: Using the cable cutters cut and remove the zip ties at each connection point of the PEX tubing
-Step 6: Place all pex tubing into one loop
-	Note: Recoil the pex tubing in order to create a small circumference
-Step 7: Use remaining 11” zip ties (4–5) to tie pex tubing together
-Step 8: Remove the center support, collapse into smaller pieces
-Step 9: Use the zip ties to group objects together (stakes, wood poles, couplings, etc.)
-Step 10: Pack tools, stakes, wood poles, couplings, etc. into the center of the chicken wire.
-Step 11: Pack kitbag
-Step 12: Check to see if any materials have been left.
+1. Carefully remove the netting from the structure.
+2. Fold netting in half, thirds, roll, and place back in bag.
+3. Remove the chicken wire.
+4. Roll chicken wire as tightly as possible and use zip ties to enclose
+5. Using the cable cutters cut and remove the zip ties at each connection point of the PEX tubing
+6. Place all pex tubing into one loop
+_Note: Recoil the pex tubing in order to create a small circumference_
+7. Use remaining 11” zip ties (4–5) to tie pex tubing together
+8. Remove the center support, collapse into smaller pieces
+9. Use the zip ties to group objects together (stakes, wood poles, couplings, etc.)
+10. Pack tools, stakes, wood poles, couplings, etc. into the center of the chicken wire.
+11. Pack kitbag
+12. Check to see if any materials have been left.
