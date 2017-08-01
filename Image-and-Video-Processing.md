@@ -1,20 +1,20 @@
 ## Introduction
-In order to build both the rural and urban hide site, we followed this framework to identify the materials, techniques, and tools needed. With this information notated, we were able to make a hide site by sourcing materials and reproducing the techniques. In some instances we adapted and changed some techniques to fit into our non military context. 
+In order to build both the rural and urban hide sites, we followed a particular framework to identify the materials, techniques, and tools needed. With this information notated, we were able to build a hide site by sourcing materials and reproducing the techniques. In some instances, we adapted and changed some techniques to fit into our non-military context. 
 
-Overall, this framework of analysis should allow you to closely examine other source materials and provide a guideline about how can you develop a different form of physical surveillance technique (e.g. ghillie suit). As some of the questions will not readily fit the new scenario adapt the questions to fit your new case.
+Overall, this framework of analysis should allow you to closely examine other source materials and provide guidelines about how can you develop a different physical surveillance technique (e.g. a "ghillie suit"). Keep in mind that some of the questions will not readily fit your scenario; adapt the questions to fit your new case.
 
 ## How to process an image
-Frequently, an image is part of a series of images. Process each individually. A subsequent image may answer questions that were generated during the processing of a previous image.
+Frequently, an image is part of a series of several images. Process each photo individually. A subsequent image may answer questions that were raised during the processing of a previous image.
 
-It is plausible then you will not be able to answer all the questions, but to try answer as many as possible. It is not a deterrent, but an opportunity to create your own techniques or to conduct further research. 
+It is possible you will not be able to answer all the questions, but to try answer as many as possible. Think of it not as a deterrent, but as an opportunity to create your own techniques or to conduct further research. 
 
 ### Source / Context
-* Where do you find this image?
-* Where is this image?
-* Who is in this image and how many people are in the image?
-* Describe what the people in the image are doing?
-* Is this a training image or real world image?
-* What kind of image is this propaganda, training image, investigative journalism, art, etc.?
+* Where did you find this image?
+* Where is this image physically taken?
+* Who is in this image, and how many people are in the image?
+* What are the people in the image doing?
+* Is this a training image or real-world image? How can you tell?
+* What kind of image is this? i.e. propaganda, training image, investigative journalism, art, etc.?
 
 ### Environment / Terrain
 * Describe the terrain 
