@@ -35,6 +35,8 @@ _Note: Keep the distance between the two holes as close as possible. However, be
 
 _Note: The ensuing shape should form a figure 8._
 
+![taping the center support](https://github.com/tiffhens/ificouldsee/blob/master/tapingthecentersupport.gif)
+
 5. Wrap duct tape around the two ends
 6. Using a tent stake and duct tape wrap the two objects together at the bottom of the pole
 
