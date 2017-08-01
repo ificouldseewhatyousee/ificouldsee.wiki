@@ -6,6 +6,7 @@ Materials can be be sourced through a hardware store and Amazon.
 
 ### Rural Hide Site
 * Camouflage Net (After determining habitat, location, and size of the site, purchase the correct camouflage, color and size).
+* PEX Tubing (3/4" x 10')
 * PEX Tubing (½" x 100')
 * PEX Tubing (⅜" x 8')
 * Zip ties 8" (100)
@@ -19,11 +20,11 @@ Materials can be be sourced through a hardware store and Amazon.
 ### Urban Hide Site #1
 * 3 telescoping poles
 * Zip ties - (need black color to reduce visibility)
-* 12x14’ or so shade cloth
-* step stool/ladder in order to get up high?
+* 12x14’ or so shade cloth (60–70% shade protection)
+* step stool/ladder/chair to hang cloth (typically found on site)
 
 
 ### Urban Hide Site #2
-* Shade cloth 
+* Shade cloth (60–70% shade protection)
 * Duct tape
-* Chair/stool
+* step stool/ladder/chair to hang cloth (typically found on site)
