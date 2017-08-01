@@ -57,7 +57,9 @@ Make 2 sets to bring in the surveillance kit.
 2. Apply and wrap duct tape around one of the 4” pieces.
 3. Place one more 4” piece parallel / adjacent to the first piece and wrap the duct tape around both pieces.
 4. Apply and wrap duct tape around the remaining two pieces to have a total of two couplings.
+
 ![taping the coupling together](https://github.com/tiffhens/ificouldsee/blob/master/tapingcoupling.gif)
+
 _Note: It is recommended to have two couplings, one to use one as a backup. If necessary make and bring more if your site is particularly challenging._
 
 ## Pre-cut PEX tubing
