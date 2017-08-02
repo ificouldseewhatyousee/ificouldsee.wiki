@@ -47,6 +47,8 @@ In order for students to grasp the concepts, prepared examples are necessary. Re
 * PEX kinked (Demo of what not to do)
 * Chicken wire (folded over spare wire at the ends)
 
+![](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/example_series.png)
+
 ## Printed Materials
 Print the following materials:
 
