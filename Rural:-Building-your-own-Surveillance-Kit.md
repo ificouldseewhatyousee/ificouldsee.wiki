@@ -2,11 +2,11 @@ Your rural surveillance kit includes the materials, tools, and gear needed to bu
 
 To reiterate, build the rural hide site a couple times prior to your mission to gain familiarity and decide what tools and materials are necessary for your surveillance task.
 
+![center support in the ground](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/basesupport_inground3.jpg)
 ##  Build the center support
 The center support is used to support the structure’s weight and to provide a larger surface area for the headspace canopy.
 
 To make the center support assemble the material and tool list below and follow the short set of instructions.
-![center support in the ground](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/basesupport_inground3.jpg)
 
 ![materials needed for center support](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/centersupporttmaterial2.JPG)
 ### Materials List
