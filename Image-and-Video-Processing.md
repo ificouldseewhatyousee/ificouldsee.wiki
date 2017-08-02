@@ -131,10 +131,10 @@ Processing a video shares many of the same elements of processing an image. You 
 
 Example:
 This is taken from an IDF (Israeli Defense Force) movie. 
-https://github.com/tiffhens/ificouldsee/blob/master/idf_video_example_01.gif
-https://github.com/tiffhens/ificouldsee/blob/master/idf_video_example_02.gif
-https://github.com/tiffhens/ificouldsee/blob/master/idf_video_example_03.gif
-https://github.com/tiffhens/ificouldsee/blob/master/idf_video_example_04.gif
+![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_example_01.gif)
+![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_example_02.gif)
+![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_example_03.gif)
+![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_example_04.gif)
 
 This shows how to write a description, notated into a timeline.
 ![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_processing_example-01.png)
