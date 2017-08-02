@@ -22,9 +22,9 @@ Heat waves, pollution, etc. can interfere capture of an image. As a guideline, s
 
 ## Shooting Techniques
 
-Bracket shooting
-ISO
-Shutter speed
+* Bracket shooting
+* ISO
+* Shutter speed
 
 ## Digiscoping Kit Combinations (Camera + Adapters + Scope + Tripod + Tripod Head)
 Lightweight, cheap, compact, mediocre image quality, video tilt and pan head
@@ -36,16 +36,16 @@ In order to familiarize yourself with equipment. We recommend completing a few t
 
 ## Task
 1. What is the longest distance you can see a license plate?
-_* Factor in time of day (dusk, morning, afternoon, evening, dawn) and weather conditions (sunny, rainy, cloudy, smoggy, etc.)
+*Factor in time of day (dusk, morning, afternoon, evening, dawn) and weather conditions (sunny, rainy, cloudy, smoggy, etc.)
 * Take pictures in different conditions.
-* Make note of the distance and conditions that the license plate is visible._
+* Make note of the distance and conditions that the license plate is visible.
 
 2. What is longest distance you can identify a face (outside)?
-_* Make note of conditions_
+* Make note of conditions
 
 3. What is the longest distance you can identify a person inside a building?
-_* What are the differences in approach for an individual in a house, gated house,  or an apartment building?
-* What are the differences in approach for the orientation of the window?_
+* What are the differences in approach for an individual in a house, gated house,  or an apartment building?
+* What are the differences in approach for the orientation of the window?
 
 ## Scouting Location Best Practices
 Pick a location that is concealed, elevated, has a clear line of sight, and at a distance that is unseen from the target’s point of view. Before going to the location use a mapping service (e.g. google earth pro) to measure distance and elevation of target and surveillance location. This will help you narrow down specific locations before scouting the site.
