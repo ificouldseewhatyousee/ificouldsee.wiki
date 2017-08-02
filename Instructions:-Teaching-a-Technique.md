@@ -1,26 +1,26 @@
 # How to Teach a Technique
-Adopting the model of open source software, these set of instructions are not dogma, but something that should be improved with more experience and student feedback. We encourage collaboration with other instructors. Share notes about what is successful. The instructions should be adapted to fit the technique or task (e.g. building an urban hide site or processing an image) that is being taught.
+Adopting the model of open source software, these set of instructions are not dogma, but something that will improve with more experience and student feedback. We encourage collaboration with other instructors. Share notes about what is successful, and what isn't. The instructions should be adapted to fit the technique or task (e.g. building an urban hide site or processing an image) that is being taught.
 
-Instructing students about surveillance techniques presents a different set of challenges than an academic class. An instructor must be prepared to not only instruct, but also be responsible for planning, logistics, material acquisition, etc. 
+Instructing students about surveillance techniques presents a different set of challenges than an academic class. An instructor must be prepared to not only instruct, but also facilitate planning, logistics, material acquisition, etc. 
 
-When conducting workshops keep notes about how workshops are conducted and received. Reflect on what feedback from the students could be incorporated, what things could be made more clear, what can be removed, or what could be added.
+When conducting workshops, keep notes about how workshops are conducted and received. What feedback from the students could be incorporated? What things could be clearer? What can be removed or added?
 
-Below is a step by step manual explaining how to be an instructor for building a rural hide site. Use this as a template to build your own instruction workflow for a different surveillance or media processing task.
+Below is a step-by-step manual explaining how to be an instructor for building a rural hide site. Use this as a template to build your own instruction workflow for a different surveillance or media processing task.
 
 # Instruction Notes: How to Build a Rural Hide Site
 
 ## Instructor Persona
-The purpose of the workshop is to teach and also to create a space that allows students to offer feedback and suggestions. We encourage a dialogue that is open to trying alternative ways of making. With this in mind, ask your students throughout the workshop for questions and feedback about the current task. We built into the schedule designated times for feedback and debrief sessions. Incorporate feedback into the workshop and refine the process as you become conversant with the workshop material and after leading several workshops. 
+The purpose of the workshop is to teach, facilitate, and also create a space that allows students to offer feedback and suggestions. We encourage a back-and-forth dialogue that is open to alternative ways of making. With this in mind, ask your students throughout the workshop for questions and feedback about the current task. We built designated times into the schedule for feedback and debrief sessions. Incorporate feedback into the workshop and refine the process as you become conversant with the workshop material, and after leading the workshop several times. 
 
 ## Class Size
 Ideally, the class should consist of 2–4 students, working in groups of two.
 
 ## Workshop Schedule
-It is recommended that the hide site workshop takes place over two sessions. This can be divided into a morning and afternoon session or over two days.
+It is recommended that the hide-site workshop takes place over two sessions. This can be divided into a morning and afternoon session, or over two days.
 
 ## Session 1 / Classroom
 
-1. Introduction
+1. Instructor introduction
 2. Demo: Instructor(s) give an introduction to hide site, materials, tools. Instructor(s) will then build a hide site allowing students to watch and address questions.
 3. Working session: Students and instructor(s) work together to build a hide site.
 4. Student session & evaluation: Students build the hide site without the instructor and an evaluation occurs after the hide site is built. 
@@ -28,17 +28,17 @@ It is recommended that the hide site workshop takes place over two sessions. Thi
 6. Mission planning / natural camouflage / kitbag construction
 
 ## Session 2 / Field
-1. Scout site: students will pick a specific site to build a hide site at a park
+1. Scout site: students will pick a specific site to build a hide-site. A public park might be a good place to start.
 2. Field construction: students build the site
 3. Evaluation: instructor(s) evaluate the site
 4. Disassembly
 5. Debrief
 
 ## Materials
-The amount of materials needed is dependent on class size. If you have a group of 2, you will need enough material for one instructor hide site, one student hide site, and prepared examples (center support, couplings, zip tie connections, etc.). Students may break the materials during the first session, have enough extra material to anticipate this possible problem. Plan in advance and leave enough time before holding the workshop for materials to be delivered and to run through a rehearsal.
+The amount of materials needed is dependent on class size. If you have a group of 2, you will need enough material for one instructor hide site, one student hide site, and prepared examples (center support, couplings, zip tie connections, etc.). Students may break the materials during the first session, so have enough extra material to anticipate this possiblity. Plan in advance, and leave enough time before holding the workshop for materials to be delivered and to run through a rehearsal.
 
 ## Examples
-In order for students to grasp the concepts, prepared examples are necessary. Recommended examples are listed below. Keep in mind this is a working list, add or remove examples. 
+In order for students to grasp the concepts, prepared examples are necessary. Recommended examples are listed below. Keep in mind this is a working list. Feel free to add or remove examples. 
 
 * Center Support (⅜” pex tubing, duct tape, extender pole)
 * Couplings (¾” pex tubing, duct tape)
@@ -47,20 +47,20 @@ In order for students to grasp the concepts, prepared examples are necessary. Re
 * PEX kinked (Demo of what not to do)
 * Chicken wire (folded over spare wire at the ends)
 
-## Printed Matter
-Print the following materials
+## Printed Materials
+Print the following materials:
 
 ### For Each Student:
 * Material and Tool Checklist (space included for student notes)
 * Map of the Field site with the perimeter outlined
 
 ### For the Class:
-Pictures of IDF hide site
+Pictures of hide site
 
 ### Field Location
-Select a public park or a private site to conduct the field session. The terrain should reflect the natural environment of that specific region. For example, southern california coastal terrain would be characterized by oak trees, grasslands, coniferous forests, etc. Ensure that there is enough natural flora to hold a session at the park or private site.
+Select a public park or a private site to conduct the field session. The terrain should reflect the natural environment of that specific region. For example, southern California coastal terrain would be characterized by oak trees, grasslands, coniferous forests, etc. Ensure that there is enough natural flora to hold a session at the park or private site.
 
-It is not recommended to build a hide site at grass lawn park.
+It is not recommended to build a hide site at a park containing only grass.
 
 Identify a perimeter by notating landmarks so students have an idea of the size of the site. Be explicit to avoid confusion. Distribute the printed maps during the field session with the perimeter outlined or notated.
 
