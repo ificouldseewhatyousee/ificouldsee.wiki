@@ -9,9 +9,12 @@ External Frame Backpack
 The center support is used to support the structure’s weight and to provide a larger surface area for the headspace canopy.
 
 To make the center support assemble the material and tool list below and follow the short set of instructions.
-![](https://github.com/tiffhens/ificouldsee/blob/master/basesupport_inground2.jpg)
+![center support in the ground](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/basesupport_inground3.jpg)
+
 
 ### Materials List
+![materials needed for center support](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/centersupporttmaterial2.JPG)
+
 * PEX Tubing (⅜” x 8’)
 * Telescoping Poles (wood preferred)
 * Tent Stakes
