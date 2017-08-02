@@ -21,12 +21,12 @@ To make the center support assemble the material and tool list below and follow 
 * Vice
 
 ![image of holes being drilled ](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/drillingholes_calloutbox.jpg)
-1. Drill the first hole approximately ½” from the top
+1. Drill the first hole approximately ½” from the top of the pole.
 2. Drill the second hole below the first hole at 90 degrees, perpendicular to the first hole. 
 _Note: Keep the distance between the two holes as close as possible. However, be careful to not overlap the two holes._
 
-3. Feed the ⅜” Tubing through the first hole
-4. Using the opposite end, feed the tubing through the second hole.
+3. Feed the ⅜” Tubing through the first hole.
+4. Using the opposite end, feed the tubing through the second hole. 
 
 ![taping the center support](https://github.com/tiffhens/ificouldsee/blob/master/tapingthecentersupport.gif)
 
