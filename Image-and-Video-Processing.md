@@ -25,21 +25,21 @@ It is possible you will not be able to answer all the questions, but to try answ
 * Is the site elevated?
 * What is the site’s physical relationship to the target?
 * What and who are they looking at?
-* Why have they chosen this site?
+* Why do you think this particular site was chosen?
 
 ### Equipment / Materials / Tools
-* Identify and list all the equipment, materials, and tools
+* Identify and list all the equipment, materials, and tools being used.
 * What is the relationship of the people to the concealed structure?
-* Are they close or far?
-* Is their sight line small or large?
-* Describe the techniques that are visible that allows them to perform their task. (e.g. How are they hanging the screen?
+* Are they close up or far away?
+* Is their line of sight narrow or wide?
+* Describe the visible techniques that allow them to perform their task. (e.g. How are they hanging the screen?)
 * Are they using onsite, found, or natural (e.g. tarp, sandbag, grass, leaves, etc.) materials to reinforce the site or provide more camouflage?
 * What optics are they using?
-* How are they supporting the optic?
+* How are the optics physically supported?
 
 ### Miscellaneous
-* What information is missing that is important in aiding your understanding?
-* Create a list of questions that are specific to the image that should be answered?
+* What information is missing that is important to aid your understanding?
+* What specific questions about the image do you have?
 
 
 ## Example
