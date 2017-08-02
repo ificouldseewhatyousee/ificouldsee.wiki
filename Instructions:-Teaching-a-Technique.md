@@ -24,15 +24,15 @@ It is recommended that the hide-site workshop takes place over two sessions. Thi
 2. Demo: Instructor(s) give an introduction to hide site, materials, tools. Instructor(s) will then build a hide site allowing students to watch and address questions.
 3. Working session: Students and instructor(s) work together to build a hide site.
 4. Student session & evaluation: Students build the hide site without the instructor and an evaluation occurs after the hide site is built. 
-5. Debrief
-6. Mission planning / natural camouflage / kitbag construction
+5. Debrief and discussion
+6. Mission planning / add natural camouflage / kitbag construction
 
 ## Session 2 / Field
 1. Scout site: students will pick a specific site to build a hide site. A public park might be a good place to start.
 2. Field construction: students build the site
 3. Evaluation: instructor(s) evaluate the site
 4. Disassembly
-5. Debrief
+5. Debrief and discussion
 
 ## Materials
 The amount of materials needed is dependent on class size. If you have a group of 2, you will need enough material for one instructor hide site, one student hide site, and prepared examples (center support, couplings, zip tie connections, etc.). Students may break the materials during the first session, so have enough extra material to anticipate this possibility. Plan in advance, and leave enough time before holding the workshop for materials to be delivered and to run through a rehearsal.
@@ -70,7 +70,7 @@ Identify a perimeter by notating landmarks so students have an idea of the size 
 Identify a meet-up point for students and instructor(s) as a place to give an introduction and to conduct the field debrief.
 
 ## Field Test
-To evaluate participants conduct a visual check with scope / binoculars approximately 500 m away. If students remain undetected at that range the will have successfully passed the test.
+To evaluate participants, conduct a visual check with a scope and/or binoculars approximately 500 meters away. If students remain undetected at that range, they will have successfully passed the test.
 
 ## Evaluation Criteria / Rubric
 ### Classroom
@@ -83,16 +83,16 @@ To evaluate participants conduct a visual check with scope / binoculars approxim
 1. Concealment
 2. Silhouette
 3. Use of natural camouflage
-4. Distance detection _(At what distance can the hide site be detected. Instructor can use a spotting scope and range finder.)_
+4. Distance detection _(At what distance can the hide site be detected? Instructor can use a spotting scope and range finder.)_
 5. Time
 
 ## Debrief Structure
-Debriefs allow for students and instructor(s) to ask and answer questions, offer suggestions, and to share experiences. The exchange of information can help different participants gain insight from their fellow peers.
+Debriefs allow time for students and instructor(s) to ask and answer questions, offer suggestions, and to share experiences. The exchange of information can help different participants gain insight from their fellow peers.
 
 # Session 1: Classroom
 
 ## Introduction (5 min)
-This workshop is an introduction to hide site construction. We have based the design of the hide site from the actual plans of the Israeli Defense Forces hide sites. These are some pictures that describe the terrain, construction, and details of the hide site. Point and describe the details in these images.
+This workshop is an introduction to hide site construction. We have based the design of the hide site from the actual plans of the Israeli Defense Forces hide sites. These are some pictures that describe the terrain, construction, and details of the hide site. Point to and describe the details in these images.
 
 E.g. The soldiers are connecting the tubing together using green electrical tape. A figure 8 center support is used to provide more strength to the overall structure. The hide site appears to be sitting in a natural depression, thus the soldiers have less work as they do not need to dig. 
 
