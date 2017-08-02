@@ -6,6 +6,8 @@ Materials can be be sourced through a hardware store and Amazon.
 
 ## Rural Hide Site
 ### Materials
+The checklist for the workshop can be found [https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/materials%26tools_01.pdf](here).
+
 * Camouflage Net (After determining habitat, location, and size of the site, purchase the correct camouflage, color and size).
 * PEX Tubing (3/4" x 10')
 * PEX Tubing (½" x 100')
