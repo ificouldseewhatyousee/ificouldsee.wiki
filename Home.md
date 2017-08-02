@@ -1,6 +1,6 @@
 # Project information
 ## Project statement
-"If I Could See What You See" is project to create an open-source surveillance photography workshop. It employs two of the common uses of the term "open-source": first, the project uses open-source information—as opposed to information that has restricted access, such as classified information—as research material; second, the project uses the infrastructure and methods of open-source software development projects—such as this GitHub repository—as a structure to organize the work of the project and to organize its products.
+"If I Could See What You See" is a project to create an open-source surveillance photography workshop. It employs two of the common uses of the term "open-source": first, the project uses open-source information—as opposed to information that has restricted access, such as classified information—as research material; second, the project uses the infrastructure and methods of open-source software development projects—such as this GitHub repository—as a structure to organize the work of the project and to organize its products.
 ## Project goals
 * "If I Could See What You See" is inherently a demystification project: it aims to take a practice—surveillance, and specifically surveillance photography—that many find obscure, or even secret, and to break this practice down into understandable pieces.
 
