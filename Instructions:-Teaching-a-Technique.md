@@ -35,7 +35,7 @@ It is recommended that the hide-site workshop takes place over two sessions. Thi
 5. Debrief
 
 ## Materials
-The amount of materials needed is dependent on class size. If you have a group of 2, you will need enough material for one instructor hide site, one student hide site, and prepared examples (center support, couplings, zip tie connections, etc.). Students may break the materials during the first session, so have enough extra material to anticipate this possiblity. Plan in advance, and leave enough time before holding the workshop for materials to be delivered and to run through a rehearsal.
+The amount of materials needed is dependent on class size. If you have a group of 2, you will need enough material for one instructor hide site, one student hide site, and prepared examples (center support, couplings, zip tie connections, etc.). Students may break the materials during the first session, so have enough extra material to anticipate this possibility. Plan in advance, and leave enough time before holding the workshop for materials to be delivered and to run through a rehearsal.
 
 ## Examples
 In order for students to grasp the concepts, prepared examples are necessary. Recommended examples are listed below. Keep in mind this is a working list. Feel free to add or remove examples. 
@@ -55,7 +55,10 @@ Print the following materials:
 * Map of the Field site with the perimeter outlined
 
 ### For the Class:
-Pictures of hide site
+* Pictures of hide site
+https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/IMG_8351small02.jpg
+https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/8968755040_31c27e0717_o-min_small02.jpg
+https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/camo3_small02.jpg
 
 ### Field Location
 Select a public park or a private site to conduct the field session. The terrain should reflect the natural environment of that specific region. For example, southern California coastal terrain would be characterized by oak trees, grasslands, coniferous forests, etc. Ensure that there is enough natural flora to hold a session at the park or private site.
@@ -238,7 +241,7 @@ Once the break is over tell students to be ready with their gear and prepare to 
 You will have 80 minutes to build your hide site. At x time we will evaluate your hide site at X distance. Remember to use natural camouflage to reduce your visibility to the outside world. The evaluation will take 30 minutes. Good luck!
 
 ## Evaluation (30 min)
-Evaluate the hide sites at X distance. Move closer until you can identify the site. Once identified go to the field and inform the student(s). Tell them to take a 10 minute break, then disassemble the hide site, and finally go back to the meetup point.
+Evaluate the hide sites at X distance. Move closer until you can identify the site. Once identified go to the field and inform the student(s). Tell them to take a 10 minute break, then disassemble the hide site, and finally go back to the meet-up point.
 
 ## Disassembly (40 min) + Break (10 min)
 
