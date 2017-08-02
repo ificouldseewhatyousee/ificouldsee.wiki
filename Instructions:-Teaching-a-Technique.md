@@ -13,7 +13,7 @@ Below is a step-by-step manual explaining how to be an instructor for building a
 The purpose of the workshop is to teach, facilitate, and also create a space that allows students to offer feedback and suggestions. We encourage a back-and-forth dialogue that is open to alternative ways of making. With this in mind, ask your students throughout the workshop for questions and feedback about the current task. We built designated times into the schedule for feedback and debrief sessions. Incorporate feedback into the workshop and refine the process as you become conversant with the workshop material, and after leading the workshop several times. 
 
 ## Class Size
-Ideally, the class should consist of 2–4 students, working in groups of two.
+Ideally the class should consist of 2–4 students, working in groups of two.
 
 ## Workshop Schedule
 It is recommended that the hide-site workshop takes place over two sessions. This can be divided into a morning and afternoon session, or over two days.
@@ -28,7 +28,7 @@ It is recommended that the hide-site workshop takes place over two sessions. Thi
 6. Mission planning / natural camouflage / kitbag construction
 
 ## Session 2 / Field
-1. Scout site: students will pick a specific site to build a hide-site. A public park might be a good place to start.
+1. Scout site: students will pick a specific site to build a hide site. A public park might be a good place to start.
 2. Field construction: students build the site
 3. Evaluation: instructor(s) evaluate the site
 4. Disassembly
@@ -181,7 +181,7 @@ Questions to answer:
 Is the terrain flat or on a grade?
 What is the habitat of the site? (Grassy, rocky, dirt, etc.)
 Is the site naturally obtrusive (plant, tree, or grass cover) or unobtrusive?
-Is a footprint necessary for the hide-site?
+Is a footprint necessary for the hide site?
 
 ### Site selection best practices:
 Determine how far you will need to be from your target.
@@ -192,7 +192,7 @@ Natural foliage aids concealment
 If you have time and can make certain that will not encounter the target, go the the target location and check to see if your surveillance location is concealed.
 
 ### Duration:
-Determine how long you will be at the hide-site. For example a shorter surveillance task (2 hours) could require less comfort than a lengthier surveillance task (12 hours).
+Determine how long you will be at the hide site. For example a shorter surveillance task (2 hours) could require less comfort than a lengthier surveillance task (12 hours).
 
 ### Sight Orientation:
 Determine the sight lines for your target and visibility for potential nuisances (animals or people).  Keep in mind that you need to maintain 360 degree awareness during the duration of the surveillance task.
