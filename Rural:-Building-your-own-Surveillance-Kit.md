@@ -29,17 +29,15 @@ _Note: Keep the distance between the two holes as close as possible. However, be
 3. Feed the ⅜” Tubing through the first hole
 4. Using the opposite end, feed the tubing through the second hole.
 
-_Note: The ensuing shape should form a figure 8._
-
 ![taping the center support](https://github.com/tiffhens/ificouldsee/blob/master/tapingthecentersupport.gif)
 
-5. Wrap duct tape around the two ends
+5. Wrap duct tape around the two ends to close the loop and form a figure-8, as seen.
 6. Using a tent stake and duct tape wrap the two objects together at the bottom of the pole
 
 ![](https://github.com/tiffhens/ificouldsee/blob/master/basesupport_stakeattach.jpg)
 
-## Build couplings
-Make 2 sets to bring in the surveillance kit.
+## Build Coupling
+Make at least 2 sets for your surveillance kit.
 
 ### Material list
 * PEX Tubing (¾” x 10’)
@@ -56,8 +54,7 @@ Make 2 sets to bring in the surveillance kit.
 3. Place one more 4” piece parallel / adjacent to the first piece and wrap the duct tape around both pieces.
 4. Apply and wrap duct tape around the remaining two pieces to have a total of two couplings.
 
-
-_Note: It is recommended to have two couplings, one to use one as a backup. If necessary make and bring more if your site is particularly challenging._
+_Note: Bring more than two sets if your site is particularly challenging. The finite adjustments may help._
 
 ## Pre-cut PEX tubing
 In general, pre cutting the PEX tubing before building the hide site on site is desired. If terrain is flat or has a mild grade then pre cutting is ideal. Less tools are needed while on site and the task can be completed by one person.
@@ -66,7 +63,7 @@ However, if a hide site is irregular (grade or shape) then onsite cutting is mor
 
 Determine what type of site you will be surveilling at and then choose whether to pre cut or not.
 
-![](https://github.com/tiffhens/ificouldsee/blob/master/pex_measure.JPG)
+![measuring pex with measuring tape](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/pex_measure_resized.jpg)
 
 ### Material list
 PEX Tubing (¾” x 10’)
