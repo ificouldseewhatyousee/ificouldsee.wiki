@@ -36,7 +36,8 @@ In order to familiarize yourself with equipment. We recommend completing a few t
 
 ## Task
 1. What is the longest distance you can see a license plate?
-*Factor in time of day (dusk, morning, afternoon, evening, dawn) and weather conditions (sunny, rainy, cloudy, smoggy, etc.)
+
+* Factor in time of day (dusk, morning, afternoon, evening, dawn) and weather conditions (sunny, rainy, cloudy, smoggy, etc.)
 * Take pictures in different conditions.
 * Make note of the distance and conditions that the license plate is visible.
 
