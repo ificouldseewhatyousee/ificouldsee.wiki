@@ -41,8 +41,10 @@ In order to familiarize yourself with equipment. We recommend completing a few t
 * Take pictures in different conditions.
 * Make note of the distance and conditions that the license plate is visible.
 
+
 2. What is longest distance you can identify a face (outside)?
 * Make note of conditions
+
 
 3. What is the longest distance you can identify a person inside a building?
 * What are the differences in approach for an individual in a house, gated house,  or an apartment building?
