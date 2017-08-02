@@ -21,10 +21,9 @@ To make the center support assemble the material and tool list below and follow 
 * ⅜” Drill bit
 * Vice
 
+![image of holes being drilled ](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/drillingholes_calloutbox.jpg)
 1. Drill the first hole approximately ½” from the top
 2. Drill the second hole below the first hole at 90 degrees, perpendicular to the first hole. 
-![](https://github.com/tiffhens/ificouldsee/blob/master/drilledholes_closeup.jpg)
-
 _Note: Keep the distance between the two holes as close as possible. However, be careful to not overlap the two holes._
 
 3. Feed the ⅜” Tubing through the first hole
