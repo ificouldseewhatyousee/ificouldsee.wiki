@@ -1,9 +1,6 @@
-Your rural surveillance kit includes the materials, tools, and gear needed to build your hide site. Refer to the materials page for all the materials needed for the rural hide site. For clarity included in each task are the specific materials and tools. 
+Your rural surveillance kit includes the materials, tools, and gear needed to build your hide site. Refer to the materials page for all the materials needed for the rural hide site. The specific materials and tools are included in each task for clarity. 
 
 To reiterate, build the rural hide site a couple times prior to your mission to gain familiarity and decide what tools and materials are necessary for your surveillance task.
-
-## Gear
-External Frame Backpack
 
 ##  Build the center support
 The center support is used to support the structure’s weight and to provide a larger surface area for the headspace canopy.
@@ -14,22 +11,19 @@ To make the center support assemble the material and tool list below and follow 
 
 ### Materials List
 ![materials needed for center support](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/centersupporttmaterial2.JPG)
-
 * PEX Tubing (⅜” x 8’)
 * Telescoping Poles (wood preferred)
 * Tent Stakes
 * Duct Tape
 
 ### Tool list
-
 * Cordless Drill
 * ⅜” Drill bit
 * Vice
 
+1. Drill the first hole approximately ½” from the top
+2. Drill the second hole below the first hole at 90 degrees, perpendicular to the first hole. 
 ![](https://github.com/tiffhens/ificouldsee/blob/master/drilledholes_closeup.jpg)
-
-1. Drill the first hole approximately a ½” from the top
-2. Drill the second hole below the first hole at 90 degrees (perpendicular)
 
 _Note: Keep the distance between the two holes as close as possible. However, be careful to not overlap the two holes._
 
