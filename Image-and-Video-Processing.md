@@ -117,7 +117,7 @@ _Tripod_
 ### Follow-up
 In order to answer the questions from the previous image, we conducted further research and discovered the reason for the cord.
 ![](https://github.com/tiffhens/ificouldsee/blob/master/7_te_a.jpg)
-The cord is used to stabilize the back of the rifle. The rifle is nearly level to the ground. The cord and the tripod seems to allow the sniper to make finite movements in the horizontal orientation removing most of the vertical movements that could impeded his ability to hit the target.
+The cord is used to stabilize the back of the rifle. The rifle is nearly level to the ground. The cord and the tripod seems to allow the sniper to make finite movements in the horizontal orientation removing most of the vertical movements that could impeded his ability to hit the target. Because the rifle is supported in the back and the front it allows the sniper to look through the scope more comfortably for a longer duration of time.
 
 In practice, one should also conduct a full processing of the new image.
 
