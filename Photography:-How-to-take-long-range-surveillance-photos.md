@@ -1,5 +1,5 @@
 # Introduction
-Long Range Surveillance photography (LRSP) also known as digiscoping is a method of connecting a spotting scope to a digital camera. The capabilities of digiscoping exceed the magnification of a telephoto lens thus it can be an economical way of capturing images at a distance.
+Long Range Surveillance Photography (LRSP) also known as digiscoping is a method of connecting a spotting scope to a digital camera. The capabilities of digiscoping exceed the magnification of a telephoto lens thus it can be an economical way of capturing images at a distance.
 
 ## Equipment
 Spotting Scope
