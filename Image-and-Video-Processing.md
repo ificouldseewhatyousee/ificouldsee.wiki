@@ -137,8 +137,8 @@ This is taken from an IDF (Israeli Defense Force) movie.
 ![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_example_04.gif)
 
 Below shows you how to write a description, notated into a timeline.
-![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_processing_example-01.png)
-![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_processing_example-02.png)
+![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_processing_example_01.png)
+![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_processing_example_02.png)
 
 ### Source / Context
 * Where did you find this video?
