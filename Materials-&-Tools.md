@@ -2,7 +2,7 @@ The material list will differ depending on the type of hide site you're building
 In the future, possible features of this page may include the ability to work collaboratively, allowing users to add materials as it suits them, or suggest places to buy, alternative material or process, etc.
 
 # Sourcing Materials & Tools
-Materials can be be sourced through a hardware store and Amazon.
+Materials can be be sourced through a hardware store and/or Amazon.
 
 ![photo of all materials and tools needed for rural site](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/materialscomposite.jpg)
 ## Rural Hide Site
