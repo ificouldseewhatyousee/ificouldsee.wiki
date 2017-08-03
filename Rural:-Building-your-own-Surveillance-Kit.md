@@ -35,6 +35,7 @@ _Note: Keep the distance between the two holes as close as possible. However, be
 
 ![](https://github.com/tiffhens/ificouldsee/blob/master/basesupport_stakeattach.jpg)
 
+![coupling put together](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/coupling2.JPG)
 ## Build Coupling
 Make at least 2 sets for your surveillance kit.
 
@@ -55,13 +56,13 @@ Make at least 2 sets for your surveillance kit.
 
 _Note: Bring more than two sets if your site is particularly challenging. The finite adjustments may help._
 
+![cutting the pex tubing with cutter](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/cuttingpex2.jpg)
 ## Pre-cut PEX tubing
 In general, pre cutting the PEX tubing before building the hide site on site is desired. If terrain is flat or has a mild grade then pre cutting is ideal. Less tools are needed while on site and the task can be completed by one person.
 
 However, if a hide site is irregular (grade or shape) then onsite cutting is more suitable. In this scenario it is highly suggested that 2 people complete the hide site. 
 
-Determine what type of site you will be surveilling at and then choose whether to pre cut or not.
-
+_Determine what type of site you will be surveilling and then choose whether to pre-cut or not._
 ![measuring pex with measuring tape](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/pex_measure_resized.jpg)
 
 ### Material list
@@ -76,7 +77,7 @@ Tape measure
 1. Unroll your tape measure
 2. Unroll PEX tubing and cut to lengths for the type of piece listed below
 
-_Note:  Quantity is listed within the (x). You should have approximately 5 feet material left over._
+_Quantity is listed within the (x). You should have approximately 5 feet material left over._
 
 Base: 26"
 Vertices (4): 11' 6"
@@ -85,6 +86,7 @@ Horizontal support (2): 11'
 3. Label each type of piece with a color coded marker or tape to aid your setup in the field.
 Three types, three colors
 
+![](https://github.com/tiffhens/ificouldsee/blob/master/chickenwire_laidflat.jpg)
 ## Pre-cut Chicken wire
 
 ### Material list
@@ -94,8 +96,6 @@ Three types, three colors
 ### Tool list
 * Wire cutter
 * Tape Measure
-
-![](https://github.com/tiffhens/ificouldsee/blob/master/chickenwire_laidflat.jpg)
 
 1. Unroll your tape measure
 2. Cut the 4'–5' sections of the wire
