@@ -39,10 +39,11 @@
 * Photo essays
 * Video clips
 
-**Contracting (aka "Follow the money")**
-* Contracting data
+**[Government spending data](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Research:-Government-spending-data)**
+* [Government spending data: United States Federal Government](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Research:-Government-spending-data:-United-States-Federal-Government)
+  * [Government spending data: United States Federal Government](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Research:-Government-spending-data:-United-States-Federal-Government:-Competitive-bidding-(FBO-FPDS))
 
-### Government contractor information
+### [Government contractor information](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Research:-Government-contractor-information)
 **Company websites**
 
 **Training course descriptions**
