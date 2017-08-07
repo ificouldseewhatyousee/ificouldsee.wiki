@@ -20,13 +20,13 @@
 
   Similarly to looking at surveillance as a job, looking at surveillance as a function of bureaucracies enables us to understand its operations in the context of what bureaucracies do in general.
 
-* ** Surveillance is a job within a bureaucracy**
+* **Surveillance is a job within a bureaucracy**
 
   These insights can enable us to structurally understand what a day of surveillance training might look like, what a week of surveillance training might look like, and so on.
 
   This is particularly true with regards to understanding training for surveillance. The way that a bureaucracy trains its members to do one task is often if not mostly the way that that bureaucracy trains its members to do other tasks. A slightly weaker but still strong statement is that there will often be similarities between how two separate bureaucracies of similar size or similar function train their members for the same tasks.
 
-* ** Surveillance training is vocational training**
+* **Surveillance training is vocational training**
 
   While surveillance can and does use vast and complex technologies, it is mostly conducted by operators who are trained at a vocational level.
 
