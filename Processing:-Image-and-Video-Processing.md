@@ -62,7 +62,7 @@ _Indoors, urban or suburban area._
 Who is in this image and how many people are in the image?
 _Telemark battalion of the Norwegian Special Forces (Norwegian patch is visible). 2 soldiers; 1 sniper and 1 possible spotter or trainee. There is no spotting equipment visible._
 
-![](https://github.com/tiffhens/ificouldsee/blob/master/uY_1pInPvUg_b.jpg)
+![](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/uY_1pInPvUg_b.jpg)
 
 What are the people in the image doing?
 _The sniper appears to be using the looped cord for a task that is unknown. One hand holding the rifle and hand reaching upwards. The spotter is crouched and observing the sniper._
@@ -116,7 +116,7 @@ _Tripod_
 
 ### Follow-up
 In order to answer the questions from the previous image, we conducted further research and discovered the reason for the cord.
-![](https://github.com/tiffhens/ificouldsee/blob/master/7_te_a.jpg)
+![](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/7_te_a.jpg)
 The cord is used to stabilize the back of the rifle. The rifle is nearly level to the ground. The cord and the tripod seems to allow the sniper to make finite movements in the horizontal orientation removing most of the vertical movements that could impeded his ability to hit the target. Because the rifle is supported in the back and the front it allows the sniper to look through the scope more comfortably for a longer duration of time.
 
 In practice, one should also conduct a full processing of the new image.
@@ -131,14 +131,14 @@ Processing a video shares many of the same elements of processing an image. You 
 
 Example:
 This is taken from an IDF (Israeli Defense Force) movie. 
-![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_example_01.gif)
-![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_example_02.gif)
-![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_example_03.gif)
-![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_example_04.gif)
+![](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/idf_video_example_01.gif)
+![](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/idf_video_example_02.gif)
+![](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/idf_video_example_03.gif)
+![](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/idf_video_example_04.gif)
 
 Below shows you how to write a description, notated into a timeline.
-![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_processing_01.png)
-![](https://github.com/tiffhens/ificouldsee/blob/master/idf_video_processing_02.png)
+![](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/idf_video_processing_01.png)
+![](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/idf_video_processing_02.png)
 
 ### Source / Context
 * Where did you find this video?
