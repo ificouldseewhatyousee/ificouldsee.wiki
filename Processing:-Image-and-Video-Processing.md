@@ -44,7 +44,7 @@ It is possible you will not be able to answer all the questions, but to try answ
 
 ## Example
 Below is an example of how to analyze an image.
-![](https://github.com/ificouldseewhatyoucouldsee/ificouldsee/blob/master/media/uY_1pInPvUg.jpeg)
+![](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/uY_1pInPvUg.jpeg)
 
 ### Filename:
 uY_1pInPvUg.jpeg
