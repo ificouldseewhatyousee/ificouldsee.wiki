@@ -5,7 +5,7 @@ You are building a hide site suitable for outdoor surveillance operations. This 
 
 ![construction reference 01](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/IMG_8351small02.jpg)
 
-![construction reference 02](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/68755040_31c27e0717_o-min_small02.jpg)
+![construction reference 02](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/8968755040_31c27e0717_o-min_small02.jpg)
 
 ![construction reference 03](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/camo3_small02.jpg)
 
