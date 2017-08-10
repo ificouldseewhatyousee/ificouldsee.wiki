@@ -47,7 +47,7 @@ In order for students to grasp the concepts, prepared examples are necessary. Re
 * PEX kinked (Demo of what not to do)
 * Chicken wire (folded over spare wire at the ends)
 
-![](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/example_series.png)
+![](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/example_series.png)
 
 ## Printed Materials
 Print the following materials:
@@ -58,9 +58,9 @@ Print the following materials:
 
 ### For the Class:
 * Pictures of hide site
-1. https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/IMG_8351small02.jpg
-2. https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/8968755040_31c27e0717_o-min_small02.jpg
-3. https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/camo3_small02.jpg
+1. https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/IMG_8351small02.jpg
+2. https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/8968755040_31c27e0717_o-min_small02.jpg
+3. https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/camo3_small02.jpg
 
 ### Field Location
 Select a public park or a private site to conduct the field session. The terrain should reflect the natural environment of that specific region. For example, southern California coastal terrain would be characterized by oak trees, grasslands, coniferous forests, etc. Ensure that there is enough natural flora to hold a session at the park or private site.
