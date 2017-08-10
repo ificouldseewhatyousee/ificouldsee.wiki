@@ -4,7 +4,7 @@ In the future, possible features of this page may include the ability to work co
 # Sourcing Materials & Tools
 Materials can be be sourced through a hardware store and/or Amazon.
 
-![photo of all materials and tools needed for rural site](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/materialscomposite.jpg)
+![photo of all materials and tools needed for rural site](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/media/materialscomposite.jpg)
 ## Rural Hide Site
 ### Materials
 The checklist for the workshop can be found [here](https://github.com/ificouldseewhatyousee/ificouldsee/blob/master/materials%26tools_01.pdf).
