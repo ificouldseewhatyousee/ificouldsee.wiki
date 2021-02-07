@@ -1,4 +1,6 @@
 # If I Could See What You See
+"If I Could See What You See" is a project to create an open-source surveillance photography workshop.
+
 ## Getting started
 * [Project information](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Project-information)
 * Research process
