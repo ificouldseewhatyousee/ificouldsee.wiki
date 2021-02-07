@@ -1,0 +1,7 @@
+# Instruction
+* [Instruction: Basic Surveillance Photography Workshop Syllabus](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Instruction:-Basic-Surveillance-Photography-Workshop-Syllabus)
+* [Instruction: Image capture: Photography: How to digiscope`](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Instruction:-Image-capture:-Photography:-How-to-digiscope)
+* [Instruction: Observation: "Target Detection" Observation Exercise](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Instruction:-Observation:-%22Target-Detection%22-Observation-Exercise)
+* [Instruction: Camouflage and Concealment: Multi environment: Materials & Tools](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Instruction:-Camouflage-and-Concealment:-Multi-environment:-Materials-&-Tools)
+* [Instruction: Camouflage and Concealment: Rural: Build your own Surveillance Kit](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Instruction:-Camouflage-and-Concealment:-Rural:-Build-your-own-Surveillance-Kit)
+* [Instruction: Camouflage and Concealment: Rural: Build a Hide Site](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Instruction:-Camouflage-and-Concealment:-Rural:-Build-a-Hide-Site)
