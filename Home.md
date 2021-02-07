@@ -3,6 +3,6 @@
 
 ## Getting started
 * [Project information](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Project-information)
-* [Research process](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Research)
+* [Research process](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Research-process)
 ## Outputs
 * [Instruction](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Instruction)
