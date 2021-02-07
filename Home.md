@@ -1,2 +1,3 @@
 # If I Could See What You See
-## [Project information](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Project-information)
+## Getting started
+### [Project information](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Project-information)
