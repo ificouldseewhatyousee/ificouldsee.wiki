@@ -3,4 +3,4 @@
 ### [Project information](https://github.com/ificouldseewhatyousee/ificouldsee/wiki/Project-information)
 ### Research process
 ### Outputs
-#### Training material
+#### Instruction
