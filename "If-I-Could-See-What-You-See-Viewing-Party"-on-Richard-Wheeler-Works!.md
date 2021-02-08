@@ -1,20 +1,20 @@
 # "If I Could See What You See Viewing Party" on Richard Wheeler Works!
 As a way to make the research process—especially the process of discovering still and video imagery—visible, project creator Richard Wheeler hosts an occasional live stream on Twitch called "Richard Wheeler Works!" (watch on [richardwheelerworks](https://www.twitch.tv/richardwheelerworks), [archived episodes available on YouTube](https://www.youtube.com/playlist?list=PLrcA6Gq0YOku4JlLWBfSv15F3Wkq4iTd9)).
 
-<a href="https://www.youtube.com/watch?v=H6fthwbl3i4" target="_blank"><img src="https://img.youtube.com/vi/H6fthwbl3i4/hqdefault.jpg" width=600></a><br>
+<a href="https://www.youtube.com/watch?v=H6fthwbl3i4" target="_blank"><img src="https://img.youtube.com/vi/H6fthwbl3i4/0.jpg" width=600></a><br>
 Richard Wheeler Works! BONUS Ep01 20210207
 
-<a href="https://www.youtube.com/watch?v=V--VuFNL650" target="_blank"><img src="https://img.youtube.com/vi/V--VuFNL650/maxresdefault.jpg" width=600></a><br>
+<a href="https://www.youtube.com/watch?v=V--VuFNL650" target="_blank"><img src="https://img.youtube.com/vi/V--VuFNL650/1.jpg" width=600></a><br>
 Richard Wheeler Works! Ep06 20210205
 
-<a href="https://www.youtube.com/watch?v=VJmyLWpx2Kk" target="_blank"><img src="https://img.youtube.com/vi/VJmyLWpx2Kk/hqdefault.jpg" width=600></a><br>
+<a href="https://www.youtube.com/watch?v=VJmyLWpx2Kk" target="_blank"><img src="https://img.youtube.com/vi/VJmyLWpx2Kk/2.jpg" width=600></a><br>
 Richard Wheeler Works! Ep05 20210203
 
-<a href="https://www.youtube.com/watch?v=8kw15wNz5IA" target="_blank"><img src="https://img.youtube.com/vi/8kw15wNz5IA/hqdefault.jpg" width=600></a><br>
+<a href="https://www.youtube.com/watch?v=8kw15wNz5IA" target="_blank"><img src="https://img.youtube.com/vi/8kw15wNz5IA/3.jpg" width=600></a><br>
 Richard Wheeler Works! Ep04 20210129
 
-<a href="https://www.youtube.com/watch?v=DMuCztgQcVI" target="_blank"><img src="https://img.youtube.com/vi/DMuCztgQcVI/hqdefault.jpg" width=600></a><br>
+<a href="https://www.youtube.com/watch?v=DMuCztgQcVI" target="_blank"><img src="https://img.youtube.com/vi/DMuCztgQcVI/0.jpg" width=600></a><br>
 Richard Wheeler Works! Ep03 20210127
 
-<a href="https://www.youtube.com/watch?v=_vebtZvs-NM" target="_blank"><img src="https://img.youtube.com/vi/_vebtZvs-NM/hqdefault.jpg" width=600></a><br>
+<a href="https://www.youtube.com/watch?v=_vebtZvs-NM" target="_blank"><img src="https://img.youtube.com/vi/_vebtZvs-NM/0.jpg" width=600></a><br>
 Richard Wheeler Works! Ep01 20210120
