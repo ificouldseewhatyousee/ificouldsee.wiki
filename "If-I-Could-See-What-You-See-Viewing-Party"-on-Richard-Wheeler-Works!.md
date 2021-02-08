@@ -4,7 +4,7 @@ As a way to make the research process—especially the process of discovering st
 <a href="https://www.youtube.com/watch?v=H6fthwbl3i4" target="_blank"><img src="https://img.youtube.com/vi/H6fthwbl3i4/hqdefault.jpg" width=600></a><br>
 Richard Wheeler Works! BONUS Ep01 20210207
 
-<a href="https://www.youtube.com/watch?v=V--VuFNL650" target="_blank"><img src="https://img.youtube.com/vi/V--VuFNL650/hqdefault.jpg" width=600></a><br>
+<a href="https://www.youtube.com/watch?v=V--VuFNL650" target="_blank"><img src="https://img.youtube.com/vi/V--VuFNL650/maxresdefault.jpg" width=600></a><br>
 Richard Wheeler Works! Ep06 20210205
 
 <a href="https://www.youtube.com/watch?v=VJmyLWpx2Kk" target="_blank"><img src="https://img.youtube.com/vi/VJmyLWpx2Kk/hqdefault.jpg" width=600></a><br>
