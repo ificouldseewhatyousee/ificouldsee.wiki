@@ -31,7 +31,7 @@
     Ministère des Armées<br>
     Armée de Terre<br>
     Commandement des forces spéciales Terre, COM FST<br>
-    13e Régiment de Dragons Parachutistes<br
+    13e Régiment de Dragons Parachutistes<br>
 * **Commando de Montfort**<br>
     (operational chain of command)<br>
     Ministère des Armées<br>
