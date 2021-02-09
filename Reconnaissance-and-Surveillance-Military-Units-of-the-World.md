@@ -2,9 +2,8 @@
 ## Belgium
 
 * [Special Forces Group (Belgium)]
-'''
-   [Belgian Armed Forces]
-     [Belgian Land Component]
-       [Special Operations Regiment (Belgium)]
-         [Special Forces Group (Belgium)]
-'''
+    [Belgian Armed Forces]
+      [Belgian Land Component]
+        [Special Operations Regiment (Belgium)]
+          [Special Forces Group (Belgium)]
+* test
