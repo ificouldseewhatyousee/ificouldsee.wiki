@@ -4,7 +4,7 @@
 |Belgium|[Belgian Armed Forces]|[Belgian Land Component]||[Special Forces Group (Belgium)]||||
 |Denmark|Frømandskorpset|Forsvarskommando (FKO)||Specialoperationskommandoen (SOKOM)|Frømandskorpset||
 |Denmark|Frømandskorpset|Forsvarskommando (FKO)||Specialoperationskommandoen (SOKOM)|Jægerkorpset||
-|Denmark|Frømandskorpset|Hjemmeværnskommandoen|Hærhjemmeværnet|Landsdelsregion Øst||Særlig Støtte og Rekognosceringskompagni (SSR)|
+|Denmark|Frømandskorpset|Hjemmeværnskommandoen|Hærhjemmeværnet|Landsdelsregion Øst|||Særlig Støtte og Rekognosceringskompagni (SSR)|
 
 ## Belgium
 * **[Special Forces Group (Belgium)]**<br>
