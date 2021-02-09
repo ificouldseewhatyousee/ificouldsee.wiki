@@ -82,3 +82,79 @@
     Commandement des Forces Aériennes<br>
     Brigade aérienne des forces de sécurité et d'intervention (BAFSI)<br>
     Commando parachutiste de l'air nº 30<br>
+## United Kingdom
+* **A (1st City of London) Battery, The Honourable Artillery Company**<br>
+    Her Majesty's Armed Forces<br>
+    Army<br>
+    16 Air Assault Brigade<br>
+    7th Parachute Regiment Royal Horse Artillery<br>
+    A (1st City of London) Battery, The Honourable Artillery Company<br>
+* **Pathfinder Platoon of the 16 Air Assault Brigade**<br>
+    Her Majesty's Armed Forces<br>
+    Army<br>
+    16 Air Assault Brigade<br>
+    Pathfinder Platoon<br>
+* **53 (Louisburg) Surveillance and Target Acquisition Air Assault Battery Royal Artillery**<br>
+    Her Majesty's Armed Forces<br>
+    Army<br>
+    16 Air Assault Brigade<br>
+    53 (Louisburg) Surveillance and Target Acquisition Air Assault Battery Royal Artillery<br>
+* **Honorable Artillery Company**<br>
+    Her Majesty's Armed Forces<br>
+    Army<br>
+    6th (United Kingdom) Division<br>
+    1st Intelligence Surveillance and Reconnaissance Brigade<br>
+    Honorable Artillery Company<br>
+* **4/73 (Sphinx) Special Observation Post Battery RA**<br>
+    Her Majesty's Armed Forces<br>
+    Army<br>
+    Royal Artillery<br>
+    5th Regiment Royal Artillery<br>
+    4/73 (Sphinx) Special Observation Post Battery RA<br>
+* **148 (Meiktila) Battery Royal Artillery**<br>
+    Her Majesty's Armed Forces<br>
+    Royal Navy<br>
+    Royal Marines<br>
+    3 Commando Brigade<br>
+    29th Commando Regiment Royal Artillery<br>
+    148 (Meiktila) Battery Royal Artillery<br>
+* **Brigade Patrol Troop of the Surveillance and Reconnaissance Squadron (SRS) of 30 Commando Information Exploitation Group**<br>
+    Her Majesty's Armed Forces<br>
+    Royal Navy<br>
+    Royal Marines<br>
+    3 Commando Brigade<br>
+    30 Commando Information Exploitation Group<br>
+    Surveillance and Reconnaissance Squadron (SRS)<br>
+    Brigade Patrol Troop<br>
+    (force provider)<br>
+* **22nd Regiment Special Air Service (SAS)**<br>
+    (operational chain of command)<br>
+    Her Majesty's Armed Forces<br>
+    Strategic Command<br>
+    United Kingdom Special Forces (UKSF)<br>
+    22nd Regiment Special Air Service (SAS)<br>
+    (force provider)<br>
+    Her Majesty's Armed Forces<br>
+    Army<br>
+    22nd Regiment Special Air Service (SAS)<br>
+* **Special Boat Service (SBS)**<br>
+    (operational chain of command)<br>
+    Her Majesty's Armed Forces<br>
+    Strategic Command<br>
+    United Kingdom Special Forces (UKSF)<br>
+    Special Boat Service (SBS)<br>
+    (force provider)<br>
+    Her Majesty's Armed Forces<br>
+    Royal Navy<br>
+    Royal Marines<br>
+    Special Boat Service (SBS)<br>
+* **Special Reconnaissance Regiment (SRR)**<br>
+    (operational chain of command)<br>
+    Her Majesty's Armed Forces<br>
+    Strategic Command<br>
+    United Kingdom Special Forces (UKSF)<br>
+    Special Reconnaissance Regiment (SRR)<br>
+    (force provider)<br>
+    Her Majesty's Armed Forces<br>
+    Army<br>
+    Special Reconnaissance Regiment (SRR)<br>
