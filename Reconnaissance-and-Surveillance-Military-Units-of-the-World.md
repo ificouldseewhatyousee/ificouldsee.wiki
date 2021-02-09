@@ -1,7 +1,7 @@
 # Reconnaissance and Surveillance Military Units of the World
-|country|armed forces|branch|division|regiment|battalion|company|
-|-|-|-|-|-|-|-|
-|Belgium|[Belgian Armed Forces]|[Belgian Land Component]||[Special Forces Group (Belgium)]|||
+|country|armed forces|branch|division|brigage|regiment|battalion|company|
+|-|-|-|-|-|-|-|-|
+|Belgium|[Belgian Armed Forces]|[Belgian Land Component]||[Special Forces Group (Belgium)]||||
 |Denmark|Frømandskorpset|Forsvarskommando (FKO)||Specialoperationskommandoen (SOKOM)|Frømandskorpset||
 |Denmark|Frømandskorpset|Forsvarskommando (FKO)||Specialoperationskommandoen (SOKOM)|Jægerkorpset||
 |Denmark|Frømandskorpset|Hjemmeværnskommandoen|Hærhjemmeværnet|Landsdelsregion Øst||Særlig Støtte og Rekognosceringskompagni (SSR)|
