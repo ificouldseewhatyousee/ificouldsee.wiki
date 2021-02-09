@@ -19,6 +19,8 @@
 * **Særlig Støtte- og Rekognosceringskompagni**<br>
     Forsvaret<br>
     Hjemmeværnskommandoen<br>
+    Hærhjemmeværnet<br>
+    Landsdelsregion Øst<br>
     Særlig Støtte og Rekognosceringskompagni (SSR) (https://www.hjv.dk/oe/HVKSSR/Sider/default.aspx)<br>
 ## France
 * **13e Régiment de Dragons Parachutistes**<br>
