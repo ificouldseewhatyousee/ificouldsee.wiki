@@ -16,7 +16,7 @@
     Forsvarskommando (FKO)<br>
     Specialoperationskommandoen (SOKOM)<br>
     Jægerkorpset<br>
-* **Særlig Støtte- og Rekognosceringskompagni**<br>
+* **Særlig Støtte og Rekognosceringskompagni**<br>
     Forsvaret<br>
     Hjemmeværnskommandoen<br>
     Hærhjemmeværnet<br>
