@@ -1,5 +1,5 @@
 # Reconnaissance and Surveillance Military Units of the World
- <font size="1">
+<font size="1">
 |country|armed forces|branch|division|brigage|regiment|battalion|company|
 |-|-|-|-|-|-|-|-|
 |Belgium|[Belgian Armed Forces]|[Belgian Land Component]||[Special Forces Group (Belgium)]||||
