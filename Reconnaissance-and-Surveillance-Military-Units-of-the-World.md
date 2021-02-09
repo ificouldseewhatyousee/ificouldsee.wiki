@@ -21,12 +21,12 @@
     Hjemmeværnskommandoen<br>
     Særlig Støtte- og Rekognosceringskompagni<br>
 ## France
-* **13e Régiment de Dragons Parachutistes**<br
+* **13e Régiment de Dragons Parachutistes**<br>
     (operational chain of command)<br>
     Ministère des Armées<br>
     Commandement des Opérations Spéciales<br>
     Commandement des forces spéciales Terre, COM FST<br>
-    13e Régiment de Dragons Parachutistes<br
+    13e Régiment de Dragons Parachutistes<br>
     (force provider)<br>
     Ministère des Armées<br>
     Armée de Terre<br>
