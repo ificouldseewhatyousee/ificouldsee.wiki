@@ -1,10 +1,10 @@
 # "If I Could See What You See Viewing Party" on Richard Wheeler Works!
 As a way to make the research process—especially the process of discovering still and video imagery—visible, project creator Richard Wheeler hosts an occasional live stream on Twitch called "Richard Wheeler Works!" (watch on [richardwheelerworks](https://www.twitch.tv/richardwheelerworks), [archived episodes available on YouTube](https://www.youtube.com/playlist?list=PLrcA6Gq0YOku4JlLWBfSv15F3Wkq4iTd9)).
 
-<a href="https://www.youtube.com/watch?v=hmeTzeG6hx8" target="_blank"><img src="https://img.youtube.com/vi/H6fthwbl3i4/0.jpg" width=600></a><br>
+<a href="https://www.youtube.com/watch?v=hmeTzeG6hx8" target="_blank"><img src="https://img.youtube.com/vi/hmeTzeG6hx8/0.jpg" width=600></a><br>
 Richard Wheeler Works! Ep08 20210212
 
-<a href="https://www.youtube.com/watch?v=Cbo0ysvi680" target="_blank"><img src="https://img.youtube.com/vi/H6fthwbl3i4/0.jpg" width=600></a><br>
+<a href="https://www.youtube.com/watch?v=Cbo0ysvi680" target="_blank"><img src="https://img.youtube.com/vi/Cbo0ysvi680/0.jpg" width=600></a><br>
 Richard Wheeler Works! Ep07 20210210
 
 <a href="https://www.youtube.com/watch?v=H6fthwbl3i4" target="_blank"><img src="https://img.youtube.com/vi/H6fthwbl3i4/0.jpg" width=600></a><br>
